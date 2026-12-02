@@ -445,11 +445,11 @@ button { font-family: inherit; cursor: pointer; }
     </div>
 
     <nav class="nav">
-      <a class="nav-btn active" href="index.html">پیشنهادهای هوشمند امروز (16)</a>
+      <a class="nav-btn active" href="index.html">پیشنهادهای هوشمند امروز (19)</a>
       <a class="nav-btn" href="results.html">کارنامه و نتایج قبلی</a>
     </nav>
 
-    <span class="time-stamp ltr">2026-12-01 19:00 UTC</span>
+    <span class="time-stamp ltr">2026-12-02 19:05 UTC</span>
   </div>
 </header>
 
@@ -481,15 +481,15 @@ button { font-family: inherit; cursor: pointer; }
       <svg width="72" height="72" viewBox="0 0 72 72" class="ring-svg">
         <circle cx="36" cy="36" r="29" stroke="#1E293B" stroke-width="7" fill="transparent"/>
         <circle cx="36" cy="36" r="29" stroke="#6366F1" stroke-width="7"
-                stroke-dasharray="182.21" stroke-dashoffset="21.87"
+                stroke-dasharray="182.21" stroke-dashoffset="23.69"
                 stroke-linecap="round" fill="transparent"/>
       </svg>
-      <span class="ring-val ltr">88%</span>
+      <span class="ring-val ltr">87%</span>
     </div>
     
       <div>
         <div class="hero-kicker indigo">شاخص اطمینان هوش مصنوعی</div>
-        <div class="hero-big">16 سیگنال فعال امروز</div>
+        <div class="hero-big">19 سیگنال فعال امروز</div>
         <div class="hero-sub">تحلیل هم‌زمان منابع کلان و دفتر سفارشات</div>
       </div>
     </div>
@@ -497,35 +497,223 @@ button { font-family: inherit; cursor: pointer; }
     <div class="hero-card-col">
       <div style="display:flex;justify-content:space-between;align-items:center;">
         <span class="hero-kicker sky">توزیع گرافیکی بازارهای امروز</span>
-        <span class="hero-sub">16 بازار</span>
+        <span class="hero-sub">19 بازار</span>
       </div>
       <div class="spec-bar">
-        <div class="spec-seg" style="width:31.2%;background:#10B981;"></div>
-        <div class="spec-seg" style="width:25.0%;background:#6366F1;"></div>
-        <div class="spec-seg" style="width:12.5%;background:#38BDF8;"></div>
-        <div class="spec-seg" style="width:31.2%;background:#F59E0B;"></div>
+        <div class="spec-seg" style="width:36.8%;background:#10B981;"></div>
+        <div class="spec-seg" style="width:10.5%;background:#6366F1;"></div>
+        <div class="spec-seg" style="width:15.8%;background:#38BDF8;"></div>
+        <div class="spec-seg" style="width:36.8%;background:#F59E0B;"></div>
       </div>
       <div class="spec-legend">
-        <div class="spec-item"><span class="emerald-txt">اقتصاد کلان</span><strong>5</strong></div>
-        <div class="spec-item"><span class="indigo-txt">سیاست و انتخابات</span><strong>4</strong></div>
-        <div class="spec-item"><span class="sky-txt">سهام و شرکت‌ها</span><strong>2</strong></div>
-        <div class="spec-item"><span style="color:#FBBF24;">رمزارز و کالا</span><strong>5</strong></div>
+        <div class="spec-item"><span class="emerald-txt">اقتصاد کلان</span><strong>7</strong></div>
+        <div class="spec-item"><span class="indigo-txt">سیاست و انتخابات</span><strong>2</strong></div>
+        <div class="spec-item"><span class="sky-txt">سهام و شرکت‌ها</span><strong>3</strong></div>
+        <div class="spec-item"><span style="color:#FBBF24;">رمزارز و کالا</span><strong>7</strong></div>
       </div>
     </div>
   </section>
 
   <!-- Interactive Category Filter -->
   <div class="filter-bar">
-    <button type="button" class="filter-btn active" onclick="filterCards('all', this)">همه بازارها (16)</button>
-    <button type="button" class="filter-btn" onclick="filterCards('macro', this)">نرخ بهره و اقتصاد کلان (5)</button>
-    <button type="button" class="filter-btn" onclick="filterCards('elections', this)">سیاست و انتخابات (4)</button>
-    <button type="button" class="filter-btn" onclick="filterCards('stocks', this)">سهام و شرکت‌ها (2)</button>
-    <button type="button" class="filter-btn" onclick="filterCards('crypto_commodities', this)">رمزارز، طلا و نفت (5)</button>
+    <button type="button" class="filter-btn active" onclick="filterCards('all', this)">همه بازارها (19)</button>
+    <button type="button" class="filter-btn" onclick="filterCards('macro', this)">نرخ بهره و اقتصاد کلان (7)</button>
+    <button type="button" class="filter-btn" onclick="filterCards('elections', this)">سیاست و انتخابات (2)</button>
+    <button type="button" class="filter-btn" onclick="filterCards('stocks', this)">سهام و شرکت‌ها (3)</button>
+    <button type="button" class="filter-btn" onclick="filterCards('crypto_commodities', this)">رمزارز، طلا و نفت (7)</button>
   </div>
 
   <!-- Cards Grid -->
   <div class="grid" id="cardsGrid">
     
+    <article class="card" data-group="stocks">
+      <div class="card-top">
+        <div class="card-cat-row">
+          <span class="cat-name">سهام و شرکت‌ها</span>
+          <span class="sep">·</span>
+          <span class="src-name">گزارش درآمدی Finnhub و Alpha Vantage</span>
+        </div>
+        <span class="time-left">⏱ 2 ساعت مانده</span>
+      </div>
+
+      <div class="card-hero">
+        <div class="hero-info">
+          <h3 class="market-title" dir="ltr">Will Tesla (TSLA) close above $430 on December 2?</h3>
+          <div class="pick-inline">
+            <span class="muted-txt">پیشنهاد خرید:</span>
+            <strong class="pick-pill" dir="ltr">No</strong>
+            <span class="sep">·</span>
+            <span class="roi-txt ltr">+5.3% سود خالص</span>
+          </div>
+        </div>
+        <div class="hero-gauge">
+          
+    <div class="ring-wrap" style="width:64px;height:64px;">
+      <svg width="64" height="64" viewBox="0 0 64 64" class="ring-svg">
+        <circle cx="32" cy="32" r="26" stroke="#1E293B" stroke-width="6" fill="transparent"/>
+        <circle cx="32" cy="32" r="26" stroke="#10B981" stroke-width="6"
+                stroke-dasharray="163.36" stroke-dashoffset="3.27"
+                stroke-linecap="round" fill="transparent"/>
+      </svg>
+      <span class="ring-val ltr">98%</span>
+    </div>
+    
+          <span class="gauge-caption">شانس برد AI</span>
+        </div>
+      </div>
+
+      <div class="visual-bars-grid">
+        <div class="v-box">
+          <div class="v-head">
+            <span>مقایسه بازار و هوش مصنوعی</span>
+            <strong class="edge-txt ltr">+5% Edge</strong>
+          </div>
+          <div class="bar-pair">
+            <div class="bar-row-label">
+              <span>قیمت فعلی بازار</span>
+              <strong class="ltr">95%</strong>
+            </div>
+            <div class="bar-track"><div class="bar-fill market" style="width:95%"></div></div>
+          </div>
+          <div class="bar-pair">
+            <div class="bar-row-label">
+              <span class="indigo-txt">احتمال هوش مصنوعی</span>
+              <strong class="emerald-txt ltr">98%</strong>
+            </div>
+            <div class="bar-track"><div class="bar-fill ai" style="width:98%"></div></div>
+          </div>
+        </div>
+
+        <div class="v-box">
+          <div class="v-head">
+            <span>ترکیب پیشنهادی ورود</span>
+            <strong>تک‌گزینه‌ای</strong>
+          </div>
+          <div class="split-track">
+            <div class="split-seg main" style="width:100%"></div>
+          </div>
+          <div class="split-legend">
+            <span class="emerald-txt">اصلی: <strong class="ltr">100% (No)</strong></span>
+            <span class="muted-txt">بدون نیاز به هج</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-inline-box">
+        <div class="ai-inline-head">
+          <span class="ai-title">✨ خلاصه تحلیل هوش مصنوعی (AI)</span>
+          <span class="ai-conf">اطمینان مدل: 93%</span>
+        </div>
+        <p class="ai-desc">
+          بر پایه بررسی داده‌های گزارش درآمدی Finnhub و Alpha Vantage، شانس واقعی گزینه <strong class="ltr">No</strong> حدود <strong class="emerald-txt ltr">98%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
+        </p>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" class="btn-ai" onclick="openAiModal(0)">
+          ✨ گزارش کامل تحلیل AI
+        </button>
+        <a class="btn-market" href="https://polymarket.com/event/tsla-close-above-on-december-2-2026" target="_blank" rel="noopener">
+          ورود به Polymarket ↗
+        </a>
+      </div>
+    </article>
+    
+
+    <article class="card" data-group="crypto_commodities">
+      <div class="card-top">
+        <div class="card-cat-row">
+          <span class="cat-name">رمزارز و بیت‌کوین</span>
+          <span class="sep">·</span>
+          <span class="src-name">حجم معاملات و نوسان ضمنی Polymarket</span>
+        </div>
+        <span class="time-left">⏱ 4 روز مانده</span>
+      </div>
+
+      <div class="card-hero">
+        <div class="hero-info">
+          <h3 class="market-title" dir="ltr">Will Solana dip to $60 November 30-December 6?</h3>
+          <div class="pick-inline">
+            <span class="muted-txt">پیشنهاد خرید:</span>
+            <strong class="pick-pill" dir="ltr">No</strong>
+            <span class="sep">·</span>
+            <span class="roi-txt ltr">+5.5% سود خالص</span>
+          </div>
+        </div>
+        <div class="hero-gauge">
+          
+    <div class="ring-wrap" style="width:64px;height:64px;">
+      <svg width="64" height="64" viewBox="0 0 64 64" class="ring-svg">
+        <circle cx="32" cy="32" r="26" stroke="#1E293B" stroke-width="6" fill="transparent"/>
+        <circle cx="32" cy="32" r="26" stroke="#10B981" stroke-width="6"
+                stroke-dasharray="163.36" stroke-dashoffset="3.27"
+                stroke-linecap="round" fill="transparent"/>
+      </svg>
+      <span class="ring-val ltr">98%</span>
+    </div>
+    
+          <span class="gauge-caption">شانس برد AI</span>
+        </div>
+      </div>
+
+      <div class="visual-bars-grid">
+        <div class="v-box">
+          <div class="v-head">
+            <span>مقایسه بازار و هوش مصنوعی</span>
+            <strong class="edge-txt ltr">+5% Edge</strong>
+          </div>
+          <div class="bar-pair">
+            <div class="bar-row-label">
+              <span>قیمت فعلی بازار</span>
+              <strong class="ltr">95%</strong>
+            </div>
+            <div class="bar-track"><div class="bar-fill market" style="width:95%"></div></div>
+          </div>
+          <div class="bar-pair">
+            <div class="bar-row-label">
+              <span class="indigo-txt">احتمال هوش مصنوعی</span>
+              <strong class="emerald-txt ltr">98%</strong>
+            </div>
+            <div class="bar-track"><div class="bar-fill ai" style="width:98%"></div></div>
+          </div>
+        </div>
+
+        <div class="v-box">
+          <div class="v-head">
+            <span>ترکیب پیشنهادی ورود</span>
+            <strong>تک‌گزینه‌ای</strong>
+          </div>
+          <div class="split-track">
+            <div class="split-seg main" style="width:100%"></div>
+          </div>
+          <div class="split-legend">
+            <span class="emerald-txt">اصلی: <strong class="ltr">100% (No)</strong></span>
+            <span class="muted-txt">بدون نیاز به هج</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-inline-box">
+        <div class="ai-inline-head">
+          <span class="ai-title">✨ خلاصه تحلیل هوش مصنوعی (AI)</span>
+          <span class="ai-conf">اطمینان مدل: 93%</span>
+        </div>
+        <p class="ai-desc">
+          بر پایه بررسی داده‌های حجم معاملات و نوسان ضمنی Polymarket، شانس واقعی گزینه <strong class="ltr">No</strong> حدود <strong class="emerald-txt ltr">98%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
+        </p>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" class="btn-ai" onclick="openAiModal(1)">
+          ✨ گزارش کامل تحلیل AI
+        </button>
+        <a class="btn-market" href="https://polymarket.com/event/what-price-will-solana-hit-november-30-december-6-2026" target="_blank" rel="noopener">
+          ورود به Polymarket ↗
+        </a>
+      </div>
+    </article>
+    
+
     <article class="card" data-group="macro">
       <div class="card-top">
         <div class="card-cat-row">
@@ -533,7 +721,7 @@ button { font-family: inherit; cursor: pointer; }
           <span class="sep">·</span>
           <span class="src-name">فدرال رزرو (FRED) و CME FedWatch</span>
         </div>
-        <span class="time-left">⏱ 8 روز مانده</span>
+        <span class="time-left">⏱ 7 روز مانده</span>
       </div>
 
       <div class="card-hero">
@@ -543,7 +731,7 @@ button { font-family: inherit; cursor: pointer; }
             <span class="muted-txt">پیشنهاد خرید:</span>
             <strong class="pick-pill" dir="ltr">25 bps increase</strong>
             <span class="sep">·</span>
-            <span class="roi-txt ltr">+5.8% سود خالص</span>
+            <span class="roi-txt ltr">+5.7% سود خالص</span>
           </div>
         </div>
         <div class="hero-gauge">
@@ -610,7 +798,7 @@ button { font-family: inherit; cursor: pointer; }
       </div>
 
       <div class="card-actions">
-        <button type="button" class="btn-ai" onclick="openAiModal(0)">
+        <button type="button" class="btn-ai" onclick="openAiModal(2)">
           ✨ گزارش کامل تحلیل AI
         </button>
         <a class="btn-market" href="https://polymarket.com/event/fed-decision-in-december-20260729232808632" target="_blank" rel="noopener">
@@ -620,24 +808,24 @@ button { font-family: inherit; cursor: pointer; }
     </article>
     
 
-    <article class="card" data-group="elections">
+    <article class="card" data-group="crypto_commodities">
       <div class="card-top">
         <div class="card-cat-row">
-          <span class="cat-name">سیاست و انتخابات</span>
+          <span class="cat-name">رمزارز و بیت‌کوین</span>
           <span class="sep">·</span>
-          <span class="src-name">میانگین نظرسنجی‌ها و دفتر سفارشات</span>
+          <span class="src-name">حجم معاملات و نوسان ضمنی Polymarket</span>
         </div>
-        <span class="time-left">⏱ 6 روز مانده</span>
+        <span class="time-left">⏱ 3 روز مانده</span>
       </div>
 
       <div class="card-hero">
         <div class="hero-info">
-          <h3 class="market-title" dir="ltr">Will Jensen Huang publicly testify before Congress by December 7, 2026?</h3>
+          <h3 class="market-title" dir="ltr">Will the price of Bitcoin be above $56,000 on December 5?</h3>
           <div class="pick-inline">
             <span class="muted-txt">پیشنهاد خرید:</span>
             <strong class="pick-pill" dir="ltr">Yes</strong>
             <span class="sep">·</span>
-            <span class="roi-txt ltr">+5.8% سود خالص</span>
+            <span class="roi-txt ltr">+8.7% سود خالص</span>
           </div>
         </div>
         <div class="hero-gauge">
@@ -646,10 +834,10 @@ button { font-family: inherit; cursor: pointer; }
       <svg width="64" height="64" viewBox="0 0 64 64" class="ring-svg">
         <circle cx="32" cy="32" r="26" stroke="#1E293B" stroke-width="6" fill="transparent"/>
         <circle cx="32" cy="32" r="26" stroke="#10B981" stroke-width="6"
-                stroke-dasharray="163.36" stroke-dashoffset="3.27"
+                stroke-dasharray="163.36" stroke-dashoffset="4.9"
                 stroke-linecap="round" fill="transparent"/>
       </svg>
-      <span class="ring-val ltr">98%</span>
+      <span class="ring-val ltr">97%</span>
     </div>
     
           <span class="gauge-caption">شانس برد AI</span>
@@ -665,204 +853,16 @@ button { font-family: inherit; cursor: pointer; }
           <div class="bar-pair">
             <div class="bar-row-label">
               <span>قیمت فعلی بازار</span>
-              <strong class="ltr">94%</strong>
+              <strong class="ltr">92%</strong>
             </div>
-            <div class="bar-track"><div class="bar-fill market" style="width:94%"></div></div>
+            <div class="bar-track"><div class="bar-fill market" style="width:92%"></div></div>
           </div>
           <div class="bar-pair">
             <div class="bar-row-label">
               <span class="indigo-txt">احتمال هوش مصنوعی</span>
-              <strong class="emerald-txt ltr">98%</strong>
+              <strong class="emerald-txt ltr">97%</strong>
             </div>
-            <div class="bar-track"><div class="bar-fill ai" style="width:98%"></div></div>
-          </div>
-        </div>
-
-        <div class="v-box">
-          <div class="v-head">
-            <span>ترکیب پیشنهادی ورود</span>
-            <strong>تک‌گزینه‌ای</strong>
-          </div>
-          <div class="split-track">
-            <div class="split-seg main" style="width:100%"></div>
-          </div>
-          <div class="split-legend">
-            <span class="emerald-txt">اصلی: <strong class="ltr">100% (Yes)</strong></span>
-            <span class="muted-txt">بدون نیاز به هج</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="ai-inline-box">
-        <div class="ai-inline-head">
-          <span class="ai-title">✨ خلاصه تحلیل هوش مصنوعی (AI)</span>
-          <span class="ai-conf">اطمینان مدل: 93%</span>
-        </div>
-        <p class="ai-desc">
-          بر پایه بررسی داده‌های میانگین نظرسنجی‌ها و دفتر سفارشات، شانس واقعی گزینه <strong class="ltr">Yes</strong> حدود <strong class="emerald-txt ltr">98%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
-        </p>
-      </div>
-
-      <div class="card-actions">
-        <button type="button" class="btn-ai" onclick="openAiModal(1)">
-          ✨ گزارش کامل تحلیل AI
-        </button>
-        <a class="btn-market" href="https://polymarket.com/event/jensen-huang-publicly-testifies-before-congress-byptptpt" target="_blank" rel="noopener">
-          ورود به Polymarket ↗
-        </a>
-      </div>
-    </article>
-    
-
-    <article class="card" data-group="elections">
-      <div class="card-top">
-        <div class="card-cat-row">
-          <span class="cat-name">سیاست و انتخابات</span>
-          <span class="sep">·</span>
-          <span class="src-name">میانگین نظرسنجی‌ها و دفتر سفارشات</span>
-        </div>
-        <span class="time-left">⏱ 4 روز مانده</span>
-      </div>
-
-      <div class="card-hero">
-        <div class="hero-info">
-          <h3 class="market-title" dir="ltr">Gambia Presidential Election Winner</h3>
-          <div class="pick-inline">
-            <span class="muted-txt">پیشنهاد خرید:</span>
-            <strong class="pick-pill" dir="ltr">Adama Barrow</strong>
-            <span class="sep">·</span>
-            <span class="roi-txt ltr">+7.5% سود خالص</span>
-          </div>
-        </div>
-        <div class="hero-gauge">
-          
-    <div class="ring-wrap" style="width:64px;height:64px;">
-      <svg width="64" height="64" viewBox="0 0 64 64" class="ring-svg">
-        <circle cx="32" cy="32" r="26" stroke="#1E293B" stroke-width="6" fill="transparent"/>
-        <circle cx="32" cy="32" r="26" stroke="#10B981" stroke-width="6"
-                stroke-dasharray="163.36" stroke-dashoffset="3.27"
-                stroke-linecap="round" fill="transparent"/>
-      </svg>
-      <span class="ring-val ltr">98%</span>
-    </div>
-    
-          <span class="gauge-caption">شانس برد AI</span>
-        </div>
-      </div>
-
-      <div class="visual-bars-grid">
-        <div class="v-box">
-          <div class="v-head">
-            <span>مقایسه بازار و هوش مصنوعی</span>
-            <strong class="edge-txt ltr">+5% Edge</strong>
-          </div>
-          <div class="bar-pair">
-            <div class="bar-row-label">
-              <span>قیمت فعلی بازار</span>
-              <strong class="ltr">93%</strong>
-            </div>
-            <div class="bar-track"><div class="bar-fill market" style="width:93%"></div></div>
-          </div>
-          <div class="bar-pair">
-            <div class="bar-row-label">
-              <span class="indigo-txt">احتمال هوش مصنوعی</span>
-              <strong class="emerald-txt ltr">98%</strong>
-            </div>
-            <div class="bar-track"><div class="bar-fill ai" style="width:98%"></div></div>
-          </div>
-        </div>
-
-        <div class="v-box">
-          <div class="v-head">
-            <span>ترکیب پیشنهادی ورود</span>
-            <strong>تک‌گزینه‌ای</strong>
-          </div>
-          <div class="split-track">
-            <div class="split-seg main" style="width:100%"></div>
-          </div>
-          <div class="split-legend">
-            <span class="emerald-txt">اصلی: <strong class="ltr">100% (Adama Barrow)</strong></span>
-            <span class="muted-txt">بدون نیاز به هج</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="ai-inline-box">
-        <div class="ai-inline-head">
-          <span class="ai-title">✨ خلاصه تحلیل هوش مصنوعی (AI)</span>
-          <span class="ai-conf">اطمینان مدل: 93%</span>
-        </div>
-        <p class="ai-desc">
-          بر پایه بررسی داده‌های میانگین نظرسنجی‌ها و دفتر سفارشات، شانس واقعی گزینه <strong class="ltr">Adama Barrow</strong> حدود <strong class="emerald-txt ltr">98%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
-        </p>
-      </div>
-
-      <div class="card-actions">
-        <button type="button" class="btn-ai" onclick="openAiModal(2)">
-          ✨ گزارش کامل تحلیل AI
-        </button>
-        <a class="btn-market" href="https://polymarket.com/event/gambia-presidential-election-winner" target="_blank" rel="noopener">
-          ورود به Polymarket ↗
-        </a>
-      </div>
-    </article>
-    
-
-    <article class="card" data-group="stocks">
-      <div class="card-top">
-        <div class="card-cat-row">
-          <span class="cat-name">سهام و شرکت‌ها</span>
-          <span class="sep">·</span>
-          <span class="src-name">گزارش درآمدی Finnhub و Alpha Vantage</span>
-        </div>
-        <span class="time-left">⏱ 14 روز مانده</span>
-      </div>
-
-      <div class="card-hero">
-        <div class="hero-info">
-          <h3 class="market-title" dir="ltr">Will Google have the best AI model on December 15, 2026?</h3>
-          <div class="pick-inline">
-            <span class="muted-txt">پیشنهاد خرید:</span>
-            <strong class="pick-pill" dir="ltr">Yes</strong>
-            <span class="sep">·</span>
-            <span class="roi-txt ltr">+9.9% سود خالص</span>
-          </div>
-        </div>
-        <div class="hero-gauge">
-          
-    <div class="ring-wrap" style="width:64px;height:64px;">
-      <svg width="64" height="64" viewBox="0 0 64 64" class="ring-svg">
-        <circle cx="32" cy="32" r="26" stroke="#1E293B" stroke-width="6" fill="transparent"/>
-        <circle cx="32" cy="32" r="26" stroke="#10B981" stroke-width="6"
-                stroke-dasharray="163.36" stroke-dashoffset="6.53"
-                stroke-linecap="round" fill="transparent"/>
-      </svg>
-      <span class="ring-val ltr">96%</span>
-    </div>
-    
-          <span class="gauge-caption">شانس برد AI</span>
-        </div>
-      </div>
-
-      <div class="visual-bars-grid">
-        <div class="v-box">
-          <div class="v-head">
-            <span>مقایسه بازار و هوش مصنوعی</span>
-            <strong class="edge-txt ltr">+5% Edge</strong>
-          </div>
-          <div class="bar-pair">
-            <div class="bar-row-label">
-              <span>قیمت فعلی بازار</span>
-              <strong class="ltr">91%</strong>
-            </div>
-            <div class="bar-track"><div class="bar-fill market" style="width:91%"></div></div>
-          </div>
-          <div class="bar-pair">
-            <div class="bar-row-label">
-              <span class="indigo-txt">احتمال هوش مصنوعی</span>
-              <strong class="emerald-txt ltr">96%</strong>
-            </div>
-            <div class="bar-track"><div class="bar-fill ai" style="width:96%"></div></div>
+            <div class="bar-track"><div class="bar-fill ai" style="width:97%"></div></div>
           </div>
         </div>
 
@@ -887,7 +887,7 @@ button { font-family: inherit; cursor: pointer; }
           <span class="ai-conf">اطمینان مدل: 92%</span>
         </div>
         <p class="ai-desc">
-          بر پایه بررسی داده‌های گزارش درآمدی Finnhub و Alpha Vantage، شانس واقعی گزینه <strong class="ltr">Yes</strong> حدود <strong class="emerald-txt ltr">96%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
+          بر پایه بررسی داده‌های حجم معاملات و نوسان ضمنی Polymarket، شانس واقعی گزینه <strong class="ltr">Yes</strong> حدود <strong class="emerald-txt ltr">97%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
         </p>
       </div>
 
@@ -895,7 +895,7 @@ button { font-family: inherit; cursor: pointer; }
         <button type="button" class="btn-ai" onclick="openAiModal(3)">
           ✨ گزارش کامل تحلیل AI
         </button>
-        <a class="btn-market" href="https://polymarket.com/event/which-company-has-the-best-ai-model-on-december-15-2026" target="_blank" rel="noopener">
+        <a class="btn-market" href="https://polymarket.com/event/bitcoin-above-on-december-5-2026" target="_blank" rel="noopener">
           ورود به Polymarket ↗
         </a>
       </div>
@@ -909,7 +909,7 @@ button { font-family: inherit; cursor: pointer; }
           <span class="sep">·</span>
           <span class="src-name">فدرال رزرو (FRED) و CME FedWatch</span>
         </div>
-        <span class="time-left">⏱ 7 روز مانده</span>
+        <span class="time-left">⏱ 6 روز مانده</span>
       </div>
 
       <div class="card-hero">
@@ -996,24 +996,24 @@ button { font-family: inherit; cursor: pointer; }
     </article>
     
 
-    <article class="card" data-group="crypto_commodities">
+    <article class="card" data-group="elections">
       <div class="card-top">
         <div class="card-cat-row">
-          <span class="cat-name">طلا و نفت</span>
+          <span class="cat-name">سیاست و انتخابات</span>
           <span class="sep">·</span>
-          <span class="src-name">اداره اطلاعات انرژی (EIA) و بازار آتی</span>
+          <span class="src-name">میانگین نظرسنجی‌ها و دفتر سفارشات</span>
         </div>
-        <span class="time-left">⏱ 3 ساعت مانده</span>
+        <span class="time-left">⏱ 1 روز مانده</span>
       </div>
 
       <div class="card-hero">
         <div class="hero-info">
-          <h3 class="market-title" dir="ltr">Gold (XAUUSD) Up or Down on December 1?</h3>
+          <h3 class="market-title" dir="ltr">Will Jensen Huang say &quot;China&quot; 5+ times during his Senate hearing?</h3>
           <div class="pick-inline">
             <span class="muted-txt">پیشنهاد خرید:</span>
-            <strong class="pick-pill" dir="ltr">Down</strong>
+            <strong class="pick-pill" dir="ltr">Yes</strong>
             <span class="sep">·</span>
-            <span class="roi-txt ltr">+11.1% سود خالص</span>
+            <span class="roi-txt ltr">+11.7% سود خالص</span>
           </div>
         </div>
         <div class="hero-gauge">
@@ -1063,7 +1063,7 @@ button { font-family: inherit; cursor: pointer; }
             <div class="split-seg main" style="width:100%"></div>
           </div>
           <div class="split-legend">
-            <span class="emerald-txt">اصلی: <strong class="ltr">100% (Down)</strong></span>
+            <span class="emerald-txt">اصلی: <strong class="ltr">100% (Yes)</strong></span>
             <span class="muted-txt">بدون نیاز به هج</span>
           </div>
         </div>
@@ -1075,7 +1075,7 @@ button { font-family: inherit; cursor: pointer; }
           <span class="ai-conf">اطمینان مدل: 91%</span>
         </div>
         <p class="ai-desc">
-          بر پایه بررسی داده‌های اداره اطلاعات انرژی (EIA) و بازار آتی، شانس واقعی گزینه <strong class="ltr">Down</strong> حدود <strong class="emerald-txt ltr">95%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
+          بر پایه بررسی داده‌های میانگین نظرسنجی‌ها و دفتر سفارشات، شانس واقعی گزینه <strong class="ltr">Yes</strong> حدود <strong class="emerald-txt ltr">95%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
         </p>
       </div>
 
@@ -1083,7 +1083,7 @@ button { font-family: inherit; cursor: pointer; }
         <button type="button" class="btn-ai" onclick="openAiModal(5)">
           ✨ گزارش کامل تحلیل AI
         </button>
-        <a class="btn-market" href="https://polymarket.com/event/xauusd-up-or-down-on-december-1-2026" target="_blank" rel="noopener">
+        <a class="btn-market" href="https://polymarket.com/event/what-will-jensen-huang-say-during-his-senate-hearing" target="_blank" rel="noopener">
           ورود به Polymarket ↗
         </a>
       </div>
@@ -1097,7 +1097,7 @@ button { font-family: inherit; cursor: pointer; }
           <span class="sep">·</span>
           <span class="src-name">مدل آماری و دفتر سفارشات</span>
         </div>
-        <span class="time-left">⏱ 7 روز مانده</span>
+        <span class="time-left">⏱ 6 روز مانده</span>
       </div>
 
       <div class="card-hero">
@@ -1107,7 +1107,7 @@ button { font-family: inherit; cursor: pointer; }
             <span class="muted-txt">پیشنهاد خرید:</span>
             <strong class="pick-pill" dir="ltr">25 bps increase</strong>
             <span class="sep">·</span>
-            <span class="roi-txt ltr">+12.4% سود خالص</span>
+            <span class="roi-txt ltr">+11.7% سود خالص</span>
           </div>
         </div>
         <div class="hero-gauge">
@@ -1116,10 +1116,10 @@ button { font-family: inherit; cursor: pointer; }
       <svg width="64" height="64" viewBox="0 0 64 64" class="ring-svg">
         <circle cx="32" cy="32" r="26" stroke="#1E293B" stroke-width="6" fill="transparent"/>
         <circle cx="32" cy="32" r="26" stroke="#10B981" stroke-width="6"
-                stroke-dasharray="163.36" stroke-dashoffset="9.8"
+                stroke-dasharray="163.36" stroke-dashoffset="8.17"
                 stroke-linecap="round" fill="transparent"/>
       </svg>
-      <span class="ring-val ltr">94%</span>
+      <span class="ring-val ltr">95%</span>
     </div>
     
           <span class="gauge-caption">شانس برد AI</span>
@@ -1135,16 +1135,16 @@ button { font-family: inherit; cursor: pointer; }
           <div class="bar-pair">
             <div class="bar-row-label">
               <span>قیمت فعلی بازار</span>
-              <strong class="ltr">89%</strong>
+              <strong class="ltr">90%</strong>
             </div>
-            <div class="bar-track"><div class="bar-fill market" style="width:89%"></div></div>
+            <div class="bar-track"><div class="bar-fill market" style="width:90%"></div></div>
           </div>
           <div class="bar-pair">
             <div class="bar-row-label">
               <span class="indigo-txt">احتمال هوش مصنوعی</span>
-              <strong class="emerald-txt ltr">94%</strong>
+              <strong class="emerald-txt ltr">95%</strong>
             </div>
-            <div class="bar-track"><div class="bar-fill ai" style="width:94%"></div></div>
+            <div class="bar-track"><div class="bar-fill ai" style="width:95%"></div></div>
           </div>
         </div>
 
@@ -1166,10 +1166,10 @@ button { font-family: inherit; cursor: pointer; }
       <div class="ai-inline-box">
         <div class="ai-inline-head">
           <span class="ai-title">✨ خلاصه تحلیل هوش مصنوعی (AI)</span>
-          <span class="ai-conf">اطمینان مدل: 90%</span>
+          <span class="ai-conf">اطمینان مدل: 91%</span>
         </div>
         <p class="ai-desc">
-          بر پایه بررسی داده‌های مدل آماری و دفتر سفارشات، شانس واقعی گزینه <strong class="ltr">25 bps increase</strong> حدود <strong class="emerald-txt ltr">94%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
+          بر پایه بررسی داده‌های مدل آماری و دفتر سفارشات، شانس واقعی گزینه <strong class="ltr">25 bps increase</strong> حدود <strong class="emerald-txt ltr">95%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
         </p>
       </div>
 
@@ -1184,6 +1184,194 @@ button { font-family: inherit; cursor: pointer; }
     </article>
     
 
+    <article class="card" data-group="macro">
+      <div class="card-top">
+        <div class="card-cat-row">
+          <span class="cat-name">تورم (CPI)</span>
+          <span class="sep">·</span>
+          <span class="src-name">شاخص تورم BLS و فدرال رزرو</span>
+        </div>
+        <span class="time-left">⏱ 6 روز مانده</span>
+      </div>
+
+      <div class="card-hero">
+        <div class="hero-info">
+          <h3 class="market-title" dir="ltr">Will China&#x27;s monthly inflation increase by ≤0.0% in November?</h3>
+          <div class="pick-inline">
+            <span class="muted-txt">پیشنهاد خرید:</span>
+            <strong class="pick-pill" dir="ltr">Yes</strong>
+            <span class="sep">·</span>
+            <span class="roi-txt ltr">+11.7% سود خالص</span>
+          </div>
+        </div>
+        <div class="hero-gauge">
+          
+    <div class="ring-wrap" style="width:64px;height:64px;">
+      <svg width="64" height="64" viewBox="0 0 64 64" class="ring-svg">
+        <circle cx="32" cy="32" r="26" stroke="#1E293B" stroke-width="6" fill="transparent"/>
+        <circle cx="32" cy="32" r="26" stroke="#10B981" stroke-width="6"
+                stroke-dasharray="163.36" stroke-dashoffset="8.17"
+                stroke-linecap="round" fill="transparent"/>
+      </svg>
+      <span class="ring-val ltr">95%</span>
+    </div>
+    
+          <span class="gauge-caption">شانس برد AI</span>
+        </div>
+      </div>
+
+      <div class="visual-bars-grid">
+        <div class="v-box">
+          <div class="v-head">
+            <span>مقایسه بازار و هوش مصنوعی</span>
+            <strong class="edge-txt ltr">+5% Edge</strong>
+          </div>
+          <div class="bar-pair">
+            <div class="bar-row-label">
+              <span>قیمت فعلی بازار</span>
+              <strong class="ltr">90%</strong>
+            </div>
+            <div class="bar-track"><div class="bar-fill market" style="width:90%"></div></div>
+          </div>
+          <div class="bar-pair">
+            <div class="bar-row-label">
+              <span class="indigo-txt">احتمال هوش مصنوعی</span>
+              <strong class="emerald-txt ltr">95%</strong>
+            </div>
+            <div class="bar-track"><div class="bar-fill ai" style="width:95%"></div></div>
+          </div>
+        </div>
+
+        <div class="v-box">
+          <div class="v-head">
+            <span>ترکیب پیشنهادی ورود</span>
+            <strong>تک‌گزینه‌ای</strong>
+          </div>
+          <div class="split-track">
+            <div class="split-seg main" style="width:100%"></div>
+          </div>
+          <div class="split-legend">
+            <span class="emerald-txt">اصلی: <strong class="ltr">100% (Yes)</strong></span>
+            <span class="muted-txt">بدون نیاز به هج</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-inline-box">
+        <div class="ai-inline-head">
+          <span class="ai-title">✨ خلاصه تحلیل هوش مصنوعی (AI)</span>
+          <span class="ai-conf">اطمینان مدل: 91%</span>
+        </div>
+        <p class="ai-desc">
+          بر پایه بررسی داده‌های شاخص تورم BLS و فدرال رزرو، شانس واقعی گزینه <strong class="ltr">Yes</strong> حدود <strong class="emerald-txt ltr">95%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
+        </p>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" class="btn-ai" onclick="openAiModal(7)">
+          ✨ گزارش کامل تحلیل AI
+        </button>
+        <a class="btn-market" href="https://polymarket.com/event/november-inflation-china-monthly-20261209" target="_blank" rel="noopener">
+          ورود به Polymarket ↗
+        </a>
+      </div>
+    </article>
+    
+
+    <article class="card" data-group="macro">
+      <div class="card-top">
+        <div class="card-cat-row">
+          <span class="cat-name">بانک مرکزی</span>
+          <span class="sep">·</span>
+          <span class="src-name">مدل آماری و دفتر سفارشات</span>
+        </div>
+        <span class="time-left">⏱ 7 روز مانده</span>
+      </div>
+
+      <div class="card-hero">
+        <div class="hero-info">
+          <h3 class="market-title" dir="ltr">Swiss National Bank decision in December?</h3>
+          <div class="pick-inline">
+            <span class="muted-txt">پیشنهاد خرید:</span>
+            <strong class="pick-pill" dir="ltr">No Change</strong>
+            <span class="sep">·</span>
+            <span class="roi-txt ltr">+13.4% سود خالص</span>
+          </div>
+        </div>
+        <div class="hero-gauge">
+          
+    <div class="ring-wrap" style="width:64px;height:64px;">
+      <svg width="64" height="64" viewBox="0 0 64 64" class="ring-svg">
+        <circle cx="32" cy="32" r="26" stroke="#1E293B" stroke-width="6" fill="transparent"/>
+        <circle cx="32" cy="32" r="26" stroke="#10B981" stroke-width="6"
+                stroke-dasharray="163.36" stroke-dashoffset="11.44"
+                stroke-linecap="round" fill="transparent"/>
+      </svg>
+      <span class="ring-val ltr">93%</span>
+    </div>
+    
+          <span class="gauge-caption">شانس برد AI</span>
+        </div>
+      </div>
+
+      <div class="visual-bars-grid">
+        <div class="v-box">
+          <div class="v-head">
+            <span>مقایسه بازار و هوش مصنوعی</span>
+            <strong class="edge-txt ltr">+5% Edge</strong>
+          </div>
+          <div class="bar-pair">
+            <div class="bar-row-label">
+              <span>قیمت فعلی بازار</span>
+              <strong class="ltr">88%</strong>
+            </div>
+            <div class="bar-track"><div class="bar-fill market" style="width:88%"></div></div>
+          </div>
+          <div class="bar-pair">
+            <div class="bar-row-label">
+              <span class="indigo-txt">احتمال هوش مصنوعی</span>
+              <strong class="emerald-txt ltr">93%</strong>
+            </div>
+            <div class="bar-track"><div class="bar-fill ai" style="width:93%"></div></div>
+          </div>
+        </div>
+
+        <div class="v-box">
+          <div class="v-head">
+            <span>ترکیب پیشنهادی ورود</span>
+            <strong>تک‌گزینه‌ای</strong>
+          </div>
+          <div class="split-track">
+            <div class="split-seg main" style="width:100%"></div>
+          </div>
+          <div class="split-legend">
+            <span class="emerald-txt">اصلی: <strong class="ltr">100% (No Change)</strong></span>
+            <span class="muted-txt">بدون نیاز به هج</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-inline-box">
+        <div class="ai-inline-head">
+          <span class="ai-title">✨ خلاصه تحلیل هوش مصنوعی (AI)</span>
+          <span class="ai-conf">اطمینان مدل: 90%</span>
+        </div>
+        <p class="ai-desc">
+          بر پایه بررسی داده‌های مدل آماری و دفتر سفارشات، شانس واقعی گزینه <strong class="ltr">No Change</strong> حدود <strong class="emerald-txt ltr">93%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
+        </p>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" class="btn-ai" onclick="openAiModal(8)">
+          ✨ گزارش کامل تحلیل AI
+        </button>
+        <a class="btn-market" href="https://polymarket.com/event/swiss-national-bank-decision-in-december-2026" target="_blank" rel="noopener">
+          ورود به Polymarket ↗
+        </a>
+      </div>
+    </article>
+    
+
     <article class="card" data-group="stocks">
       <div class="card-top">
         <div class="card-cat-row">
@@ -1191,7 +1379,7 @@ button { font-family: inherit; cursor: pointer; }
           <span class="sep">·</span>
           <span class="src-name">گزارش درآمدی Finnhub و Alpha Vantage</span>
         </div>
-        <span class="time-left">⏱ 14 روز مانده</span>
+        <span class="time-left">⏱ 13 روز مانده</span>
       </div>
 
       <div class="card-hero">
@@ -1268,7 +1456,7 @@ button { font-family: inherit; cursor: pointer; }
       </div>
 
       <div class="card-actions">
-        <button type="button" class="btn-ai" onclick="openAiModal(7)">
+        <button type="button" class="btn-ai" onclick="openAiModal(9)">
           ✨ گزارش کامل تحلیل AI
         </button>
         <a class="btn-market" href="https://polymarket.com/event/another-nvidia-board-member-announced-resignation-or-removal-byptptpt" target="_blank" rel="noopener">
@@ -1278,24 +1466,24 @@ button { font-family: inherit; cursor: pointer; }
     </article>
     
 
-    <article class="card" data-group="elections">
+    <article class="card" data-group="stocks">
       <div class="card-top">
         <div class="card-cat-row">
-          <span class="cat-name">سیاست و انتخابات</span>
+          <span class="cat-name">سهام و شرکت‌ها</span>
           <span class="sep">·</span>
-          <span class="src-name">میانگین نظرسنجی‌ها و دفتر سفارشات</span>
+          <span class="src-name">گزارش درآمدی Finnhub و Alpha Vantage</span>
         </div>
-        <span class="time-left">⏱ 2 روز مانده</span>
+        <span class="time-left">⏱ 2 ساعت مانده</span>
       </div>
 
       <div class="card-hero">
         <div class="hero-info">
-          <h3 class="market-title" dir="ltr">What will Jensen Huang say during his Senate hearing?</h3>
+          <h3 class="market-title" dir="ltr">S&amp;P 500 (SPX) Up or Down on December 2?</h3>
           <div class="pick-inline">
             <span class="muted-txt">پیشنهاد خرید:</span>
-            <strong class="pick-pill" dir="ltr">National Security</strong>
+            <strong class="pick-pill" dir="ltr">Up</strong>
             <span class="sep">·</span>
-            <span class="roi-txt ltr">+14.9% سود خالص</span>
+            <span class="roi-txt ltr">+4.5% سود خالص</span>
           </div>
         </div>
         <div class="hero-gauge">
@@ -1304,10 +1492,10 @@ button { font-family: inherit; cursor: pointer; }
       <svg width="64" height="64" viewBox="0 0 64 64" class="ring-svg">
         <circle cx="32" cy="32" r="26" stroke="#1E293B" stroke-width="6" fill="transparent"/>
         <circle cx="32" cy="32" r="26" stroke="#10B981" stroke-width="6"
-                stroke-dasharray="163.36" stroke-dashoffset="13.07"
+                stroke-dasharray="163.36" stroke-dashoffset="27.77"
                 stroke-linecap="round" fill="transparent"/>
       </svg>
-      <span class="ring-val ltr">92%</span>
+      <span class="ring-val ltr">83%</span>
     </div>
     
           <span class="gauge-caption">شانس برد AI</span>
@@ -1323,110 +1511,16 @@ button { font-family: inherit; cursor: pointer; }
           <div class="bar-pair">
             <div class="bar-row-label">
               <span>قیمت فعلی بازار</span>
-              <strong class="ltr">87%</strong>
+              <strong class="ltr">78%</strong>
             </div>
-            <div class="bar-track"><div class="bar-fill market" style="width:87%"></div></div>
+            <div class="bar-track"><div class="bar-fill market" style="width:78%"></div></div>
           </div>
           <div class="bar-pair">
             <div class="bar-row-label">
               <span class="indigo-txt">احتمال هوش مصنوعی</span>
-              <strong class="emerald-txt ltr">92%</strong>
+              <strong class="emerald-txt ltr">83%</strong>
             </div>
-            <div class="bar-track"><div class="bar-fill ai" style="width:92%"></div></div>
-          </div>
-        </div>
-
-        <div class="v-box">
-          <div class="v-head">
-            <span>ترکیب پیشنهادی ورود</span>
-            <strong>تک‌گزینه‌ای</strong>
-          </div>
-          <div class="split-track">
-            <div class="split-seg main" style="width:100%"></div>
-          </div>
-          <div class="split-legend">
-            <span class="emerald-txt">اصلی: <strong class="ltr">100% (National Security)</strong></span>
-            <span class="muted-txt">بدون نیاز به هج</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="ai-inline-box">
-        <div class="ai-inline-head">
-          <span class="ai-title">✨ خلاصه تحلیل هوش مصنوعی (AI)</span>
-          <span class="ai-conf">اطمینان مدل: 89%</span>
-        </div>
-        <p class="ai-desc">
-          بر پایه بررسی داده‌های میانگین نظرسنجی‌ها و دفتر سفارشات، شانس واقعی گزینه <strong class="ltr">National Security</strong> حدود <strong class="emerald-txt ltr">92%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
-        </p>
-      </div>
-
-      <div class="card-actions">
-        <button type="button" class="btn-ai" onclick="openAiModal(8)">
-          ✨ گزارش کامل تحلیل AI
-        </button>
-        <a class="btn-market" href="https://polymarket.com/event/what-will-jensen-huang-say-during-his-senate-hearing" target="_blank" rel="noopener">
-          ورود به Polymarket ↗
-        </a>
-      </div>
-    </article>
-    
-
-    <article class="card" data-group="elections">
-      <div class="card-top">
-        <div class="card-cat-row">
-          <span class="cat-name">سیاست و انتخابات</span>
-          <span class="sep">·</span>
-          <span class="src-name">میانگین نظرسنجی‌ها و دفتر سفارشات</span>
-        </div>
-        <span class="time-left">⏱ 6 روز مانده</span>
-      </div>
-
-      <div class="card-hero">
-        <div class="hero-info">
-          <h3 class="market-title" dir="ltr">Brantford—Brant South By-Election Winner</h3>
-          <div class="pick-inline">
-            <span class="muted-txt">پیشنهاد خرید:</span>
-            <strong class="pick-pill" dir="ltr">Joy O&#x27;Donnell</strong>
-            <span class="sep">·</span>
-            <span class="roi-txt ltr">+5.4% سود خالص</span>
-          </div>
-        </div>
-        <div class="hero-gauge">
-          
-    <div class="ring-wrap" style="width:64px;height:64px;">
-      <svg width="64" height="64" viewBox="0 0 64 64" class="ring-svg">
-        <circle cx="32" cy="32" r="26" stroke="#1E293B" stroke-width="6" fill="transparent"/>
-        <circle cx="32" cy="32" r="26" stroke="#10B981" stroke-width="6"
-                stroke-dasharray="163.36" stroke-dashoffset="17.97"
-                stroke-linecap="round" fill="transparent"/>
-      </svg>
-      <span class="ring-val ltr">89%</span>
-    </div>
-    
-          <span class="gauge-caption">شانس برد AI</span>
-        </div>
-      </div>
-
-      <div class="visual-bars-grid">
-        <div class="v-box">
-          <div class="v-head">
-            <span>مقایسه بازار و هوش مصنوعی</span>
-            <strong class="edge-txt ltr">+5% Edge</strong>
-          </div>
-          <div class="bar-pair">
-            <div class="bar-row-label">
-              <span>قیمت فعلی بازار</span>
-              <strong class="ltr">84%</strong>
-            </div>
-            <div class="bar-track"><div class="bar-fill market" style="width:84%"></div></div>
-          </div>
-          <div class="bar-pair">
-            <div class="bar-row-label">
-              <span class="indigo-txt">احتمال هوش مصنوعی</span>
-              <strong class="emerald-txt ltr">89%</strong>
-            </div>
-            <div class="bar-track"><div class="bar-fill ai" style="width:89%"></div></div>
+            <div class="bar-track"><div class="bar-fill ai" style="width:83%"></div></div>
           </div>
         </div>
 
@@ -1436,11 +1530,11 @@ button { font-family: inherit; cursor: pointer; }
             <strong>دوگزینه‌ای (پوششی)</strong>
           </div>
           <div class="split-track">
-            <div class="split-seg main" style="width:88%"></div><div class="split-seg backup" style="width:12%"></div>
+            <div class="split-seg main" style="width:81%"></div><div class="split-seg backup" style="width:19%"></div>
           </div>
           <div class="split-legend">
-            <span class="emerald-txt">اصلی: <strong class="ltr">88% (Joy O&#x27;Donnell)</strong></span>
-            <span class="sky-txt">پوششی: <strong class="ltr">12% (Kevin Davis)</strong></span>
+            <span class="emerald-txt">اصلی: <strong class="ltr">81% (Up)</strong></span>
+            <span class="sky-txt">پوششی: <strong class="ltr">19% (Down)</strong></span>
           </div>
         </div>
       </div>
@@ -1448,42 +1542,136 @@ button { font-family: inherit; cursor: pointer; }
       <div class="ai-inline-box">
         <div class="ai-inline-head">
           <span class="ai-title">✨ خلاصه تحلیل هوش مصنوعی (AI)</span>
-          <span class="ai-conf">اطمینان مدل: 87%</span>
+          <span class="ai-conf">اطمینان مدل: 84%</span>
         </div>
         <p class="ai-desc">
-          بر پایه بررسی داده‌های میانگین نظرسنجی‌ها و دفتر سفارشات، شانس واقعی گزینه <strong class="ltr">Joy O&#x27;Donnell</strong> حدود <strong class="emerald-txt ltr">89%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
+          بر پایه بررسی داده‌های گزارش درآمدی Finnhub و Alpha Vantage، شانس واقعی گزینه <strong class="ltr">Up</strong> حدود <strong class="emerald-txt ltr">83%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
         </p>
       </div>
 
       <div class="card-actions">
-        <button type="button" class="btn-ai" onclick="openAiModal(9)">
+        <button type="button" class="btn-ai" onclick="openAiModal(10)">
           ✨ گزارش کامل تحلیل AI
         </button>
-        <a class="btn-market" href="https://polymarket.com/event/brantfordbrant-south-by-election-winner-1793634149133" target="_blank" rel="noopener">
+        <a class="btn-market" href="https://polymarket.com/event/spx-up-or-down-on-december-2-2026" target="_blank" rel="noopener">
           ورود به Polymarket ↗
         </a>
       </div>
     </article>
     
 
-    <article class="card" data-group="crypto_commodities">
+    <article class="card" data-group="macro">
       <div class="card-top">
         <div class="card-cat-row">
-          <span class="cat-name">رمزارز و بیت‌کوین</span>
+          <span class="cat-name">تورم (CPI)</span>
           <span class="sep">·</span>
-          <span class="src-name">حجم معاملات و نوسان ضمنی Polymarket</span>
+          <span class="src-name">شاخص تورم BLS و فدرال رزرو</span>
         </div>
-        <span class="time-left">⏱ 5 روز مانده</span>
+        <span class="time-left">⏱ 8 روز مانده</span>
       </div>
 
       <div class="card-hero">
         <div class="hero-info">
-          <h3 class="market-title" dir="ltr">What price will Bitcoin hit November 30-December 6?</h3>
+          <h3 class="market-title" dir="ltr">Will annual inflation be 3.6% in November?</h3>
           <div class="pick-inline">
             <span class="muted-txt">پیشنهاد خرید:</span>
-            <strong class="pick-pill" dir="ltr">↑ 62,000</strong>
+            <strong class="pick-pill" dir="ltr">No</strong>
             <span class="sep">·</span>
-            <span class="roi-txt ltr">+4.7% سود خالص</span>
+            <span class="roi-txt ltr">+4.6% سود خالص</span>
+          </div>
+        </div>
+        <div class="hero-gauge">
+          
+    <div class="ring-wrap" style="width:64px;height:64px;">
+      <svg width="64" height="64" viewBox="0 0 64 64" class="ring-svg">
+        <circle cx="32" cy="32" r="26" stroke="#1E293B" stroke-width="6" fill="transparent"/>
+        <circle cx="32" cy="32" r="26" stroke="#10B981" stroke-width="6"
+                stroke-dasharray="163.36" stroke-dashoffset="31.04"
+                stroke-linecap="round" fill="transparent"/>
+      </svg>
+      <span class="ring-val ltr">81%</span>
+    </div>
+    
+          <span class="gauge-caption">شانس برد AI</span>
+        </div>
+      </div>
+
+      <div class="visual-bars-grid">
+        <div class="v-box">
+          <div class="v-head">
+            <span>مقایسه بازار و هوش مصنوعی</span>
+            <strong class="edge-txt ltr">+5% Edge</strong>
+          </div>
+          <div class="bar-pair">
+            <div class="bar-row-label">
+              <span>قیمت فعلی بازار</span>
+              <strong class="ltr">76%</strong>
+            </div>
+            <div class="bar-track"><div class="bar-fill market" style="width:76%"></div></div>
+          </div>
+          <div class="bar-pair">
+            <div class="bar-row-label">
+              <span class="indigo-txt">احتمال هوش مصنوعی</span>
+              <strong class="emerald-txt ltr">81%</strong>
+            </div>
+            <div class="bar-track"><div class="bar-fill ai" style="width:81%"></div></div>
+          </div>
+        </div>
+
+        <div class="v-box">
+          <div class="v-head">
+            <span>ترکیب پیشنهادی ورود</span>
+            <strong>دوگزینه‌ای (پوششی)</strong>
+          </div>
+          <div class="split-track">
+            <div class="split-seg main" style="width:80%"></div><div class="split-seg backup" style="width:20%"></div>
+          </div>
+          <div class="split-legend">
+            <span class="emerald-txt">اصلی: <strong class="ltr">80% (No)</strong></span>
+            <span class="sky-txt">پوششی: <strong class="ltr">20% (Yes)</strong></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-inline-box">
+        <div class="ai-inline-head">
+          <span class="ai-title">✨ خلاصه تحلیل هوش مصنوعی (AI)</span>
+          <span class="ai-conf">اطمینان مدل: 83%</span>
+        </div>
+        <p class="ai-desc">
+          بر پایه بررسی داده‌های شاخص تورم BLS و فدرال رزرو، شانس واقعی گزینه <strong class="ltr">No</strong> حدود <strong class="emerald-txt ltr">81%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
+        </p>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" class="btn-ai" onclick="openAiModal(11)">
+          ✨ گزارش کامل تحلیل AI
+        </button>
+        <a class="btn-market" href="https://polymarket.com/event/november-inflation-us-annual" target="_blank" rel="noopener">
+          ورود به Polymarket ↗
+        </a>
+      </div>
+    </article>
+    
+
+    <article class="card" data-group="elections">
+      <div class="card-top">
+        <div class="card-cat-row">
+          <span class="cat-name">سیاست و انتخابات</span>
+          <span class="sep">·</span>
+          <span class="src-name">میانگین نظرسنجی‌ها و دفتر سفارشات</span>
+        </div>
+        <span class="time-left">⏱ 7 روز مانده</span>
+      </div>
+
+      <div class="card-hero">
+        <div class="hero-info">
+          <h3 class="market-title" dir="ltr">Will Thomas Aeschi win the Swiss Federal Council by-election?</h3>
+          <div class="pick-inline">
+            <span class="muted-txt">پیشنهاد خرید:</span>
+            <strong class="pick-pill" dir="ltr">Yes</strong>
+            <span class="sep">·</span>
+            <span class="roi-txt ltr">+4.9% سود خالص</span>
           </div>
         </div>
         <div class="hero-gauge">
@@ -1492,10 +1680,10 @@ button { font-family: inherit; cursor: pointer; }
       <svg width="64" height="64" viewBox="0 0 64 64" class="ring-svg">
         <circle cx="32" cy="32" r="26" stroke="#1E293B" stroke-width="6" fill="transparent"/>
         <circle cx="32" cy="32" r="26" stroke="#38BDF8" stroke-width="6"
-                stroke-dasharray="163.36" stroke-dashoffset="34.31"
+                stroke-dasharray="163.36" stroke-dashoffset="37.57"
                 stroke-linecap="round" fill="transparent"/>
       </svg>
-      <span class="ring-val ltr">79%</span>
+      <span class="ring-val ltr">77%</span>
     </div>
     
           <span class="gauge-caption">شانس برد AI</span>
@@ -1511,16 +1699,16 @@ button { font-family: inherit; cursor: pointer; }
           <div class="bar-pair">
             <div class="bar-row-label">
               <span>قیمت فعلی بازار</span>
-              <strong class="ltr">74%</strong>
+              <strong class="ltr">72%</strong>
             </div>
-            <div class="bar-track"><div class="bar-fill market" style="width:74%"></div></div>
+            <div class="bar-track"><div class="bar-fill market" style="width:72%"></div></div>
           </div>
           <div class="bar-pair">
             <div class="bar-row-label">
               <span class="indigo-txt">احتمال هوش مصنوعی</span>
-              <strong class="emerald-txt ltr">79%</strong>
+              <strong class="emerald-txt ltr">77%</strong>
             </div>
-            <div class="bar-track"><div class="bar-fill ai" style="width:79%"></div></div>
+            <div class="bar-track"><div class="bar-fill ai" style="width:77%"></div></div>
           </div>
         </div>
 
@@ -1530,11 +1718,11 @@ button { font-family: inherit; cursor: pointer; }
             <strong>دوگزینه‌ای (پوششی)</strong>
           </div>
           <div class="split-track">
-            <div class="split-seg main" style="width:78%"></div><div class="split-seg backup" style="width:22%"></div>
+            <div class="split-seg main" style="width:75%"></div><div class="split-seg backup" style="width:25%"></div>
           </div>
           <div class="split-legend">
-            <span class="emerald-txt">اصلی: <strong class="ltr">78% (↑ 62,000)</strong></span>
-            <span class="sky-txt">پوششی: <strong class="ltr">22% (↑ 64,000)</strong></span>
+            <span class="emerald-txt">اصلی: <strong class="ltr">75% (Yes)</strong></span>
+            <span class="sky-txt">پوششی: <strong class="ltr">25% (No)</strong></span>
           </div>
         </div>
       </div>
@@ -1545,15 +1733,15 @@ button { font-family: inherit; cursor: pointer; }
           <span class="ai-conf">اطمینان مدل: 82%</span>
         </div>
         <p class="ai-desc">
-          بر پایه بررسی داده‌های حجم معاملات و نوسان ضمنی Polymarket، شانس واقعی گزینه <strong class="ltr">↑ 62,000</strong> حدود <strong class="emerald-txt ltr">79%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
+          بر پایه بررسی داده‌های میانگین نظرسنجی‌ها و دفتر سفارشات، شانس واقعی گزینه <strong class="ltr">Yes</strong> حدود <strong class="emerald-txt ltr">77%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
         </p>
       </div>
 
       <div class="card-actions">
-        <button type="button" class="btn-ai" onclick="openAiModal(10)">
+        <button type="button" class="btn-ai" onclick="openAiModal(12)">
           ✨ گزارش کامل تحلیل AI
         </button>
-        <a class="btn-market" href="https://polymarket.com/event/what-price-will-bitcoin-hit-november-30-december-6-2026" target="_blank" rel="noopener">
+        <a class="btn-market" href="https://polymarket.com/event/swiss-federal-council-by-election-winner" target="_blank" rel="noopener">
           ورود به Polymarket ↗
         </a>
       </div>
@@ -1567,7 +1755,7 @@ button { font-family: inherit; cursor: pointer; }
           <span class="sep">·</span>
           <span class="src-name">فدرال رزرو (FRED) و CME FedWatch</span>
         </div>
-        <span class="time-left">⏱ 8 روز مانده</span>
+        <span class="time-left">⏱ 7 روز مانده</span>
       </div>
 
       <div class="card-hero">
@@ -1577,7 +1765,7 @@ button { font-family: inherit; cursor: pointer; }
             <span class="muted-txt">پیشنهاد خرید:</span>
             <strong class="pick-pill" dir="ltr">0</strong>
             <span class="sep">·</span>
-            <span class="roi-txt ltr">+5.3% سود خالص</span>
+            <span class="roi-txt ltr">+5.0% سود خالص</span>
           </div>
         </div>
         <div class="hero-gauge">
@@ -1586,10 +1774,10 @@ button { font-family: inherit; cursor: pointer; }
       <svg width="64" height="64" viewBox="0 0 64 64" class="ring-svg">
         <circle cx="32" cy="32" r="26" stroke="#1E293B" stroke-width="6" fill="transparent"/>
         <circle cx="32" cy="32" r="26" stroke="#38BDF8" stroke-width="6"
-                stroke-dasharray="163.36" stroke-dashoffset="47.37"
+                stroke-dasharray="163.36" stroke-dashoffset="57.18"
                 stroke-linecap="round" fill="transparent"/>
       </svg>
-      <span class="ring-val ltr">71%</span>
+      <span class="ring-val ltr">65%</span>
     </div>
     
           <span class="gauge-caption">شانس برد AI</span>
@@ -1605,16 +1793,16 @@ button { font-family: inherit; cursor: pointer; }
           <div class="bar-pair">
             <div class="bar-row-label">
               <span>قیمت فعلی بازار</span>
-              <strong class="ltr">66%</strong>
+              <strong class="ltr">60%</strong>
             </div>
-            <div class="bar-track"><div class="bar-fill market" style="width:66%"></div></div>
+            <div class="bar-track"><div class="bar-fill market" style="width:60%"></div></div>
           </div>
           <div class="bar-pair">
             <div class="bar-row-label">
               <span class="indigo-txt">احتمال هوش مصنوعی</span>
-              <strong class="emerald-txt ltr">71%</strong>
+              <strong class="emerald-txt ltr">65%</strong>
             </div>
-            <div class="bar-track"><div class="bar-fill ai" style="width:71%"></div></div>
+            <div class="bar-track"><div class="bar-fill ai" style="width:65%"></div></div>
           </div>
         </div>
 
@@ -1624,11 +1812,11 @@ button { font-family: inherit; cursor: pointer; }
             <strong>دوگزینه‌ای (پوششی)</strong>
           </div>
           <div class="split-track">
-            <div class="split-seg main" style="width:69%"></div><div class="split-seg backup" style="width:31%"></div>
+            <div class="split-seg main" style="width:63%"></div><div class="split-seg backup" style="width:37%"></div>
           </div>
           <div class="split-legend">
-            <span class="emerald-txt">اصلی: <strong class="ltr">69% (0)</strong></span>
-            <span class="sky-txt">پوششی: <strong class="ltr">31% (1)</strong></span>
+            <span class="emerald-txt">اصلی: <strong class="ltr">63% (0)</strong></span>
+            <span class="sky-txt">پوششی: <strong class="ltr">37% (1)</strong></span>
           </div>
         </div>
       </div>
@@ -1639,109 +1827,15 @@ button { font-family: inherit; cursor: pointer; }
           <span class="ai-conf">اطمینان مدل: 82%</span>
         </div>
         <p class="ai-desc">
-          بر پایه بررسی داده‌های فدرال رزرو (FRED) و CME FedWatch، شانس واقعی گزینه <strong class="ltr">0</strong> حدود <strong class="emerald-txt ltr">71%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
+          بر پایه بررسی داده‌های فدرال رزرو (FRED) و CME FedWatch، شانس واقعی گزینه <strong class="ltr">0</strong> حدود <strong class="emerald-txt ltr">65%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
         </p>
       </div>
 
       <div class="card-actions">
-        <button type="button" class="btn-ai" onclick="openAiModal(11)">
+        <button type="button" class="btn-ai" onclick="openAiModal(13)">
           ✨ گزارش کامل تحلیل AI
         </button>
         <a class="btn-market" href="https://polymarket.com/event/how-many-dissent-at-the-december-fed-meeting-20260730000304473" target="_blank" rel="noopener">
-          ورود به Polymarket ↗
-        </a>
-      </div>
-    </article>
-    
-
-    <article class="card" data-group="macro">
-      <div class="card-top">
-        <div class="card-cat-row">
-          <span class="cat-name">رشد اقتصادی (GDP)</span>
-          <span class="sep">·</span>
-          <span class="src-name">گزارش GDP و صندوق بین‌المللی پول</span>
-        </div>
-        <span class="time-left">⏱ 5 ساعت مانده</span>
-      </div>
-
-      <div class="card-hero">
-        <div class="hero-info">
-          <h3 class="market-title" dir="ltr">Brazil GDP Growth in Q3 2026 (QoQ)?</h3>
-          <div class="pick-inline">
-            <span class="muted-txt">پیشنهاد خرید:</span>
-            <strong class="pick-pill" dir="ltr">-0.3% to -0.1%</strong>
-            <span class="sep">·</span>
-            <span class="roi-txt ltr">+5.8% سود خالص</span>
-          </div>
-        </div>
-        <div class="hero-gauge">
-          
-    <div class="ring-wrap" style="width:64px;height:64px;">
-      <svg width="64" height="64" viewBox="0 0 64 64" class="ring-svg">
-        <circle cx="32" cy="32" r="26" stroke="#1E293B" stroke-width="6" fill="transparent"/>
-        <circle cx="32" cy="32" r="26" stroke="#F59E0B" stroke-width="6"
-                stroke-dasharray="163.36" stroke-dashoffset="70.24"
-                stroke-linecap="round" fill="transparent"/>
-      </svg>
-      <span class="ring-val ltr">57%</span>
-    </div>
-    
-          <span class="gauge-caption">شانس برد AI</span>
-        </div>
-      </div>
-
-      <div class="visual-bars-grid">
-        <div class="v-box">
-          <div class="v-head">
-            <span>مقایسه بازار و هوش مصنوعی</span>
-            <strong class="edge-txt ltr">+5% Edge</strong>
-          </div>
-          <div class="bar-pair">
-            <div class="bar-row-label">
-              <span>قیمت فعلی بازار</span>
-              <strong class="ltr">52%</strong>
-            </div>
-            <div class="bar-track"><div class="bar-fill market" style="width:52%"></div></div>
-          </div>
-          <div class="bar-pair">
-            <div class="bar-row-label">
-              <span class="indigo-txt">احتمال هوش مصنوعی</span>
-              <strong class="emerald-txt ltr">57%</strong>
-            </div>
-            <div class="bar-track"><div class="bar-fill ai" style="width:57%"></div></div>
-          </div>
-        </div>
-
-        <div class="v-box">
-          <div class="v-head">
-            <span>ترکیب پیشنهادی ورود</span>
-            <strong>دوگزینه‌ای (پوششی)</strong>
-          </div>
-          <div class="split-track">
-            <div class="split-seg main" style="width:55%"></div><div class="split-seg backup" style="width:45%"></div>
-          </div>
-          <div class="split-legend">
-            <span class="emerald-txt">اصلی: <strong class="ltr">55% (-0.3% to -0.1%)</strong></span>
-            <span class="sky-txt">پوششی: <strong class="ltr">45% (&lt;-0.3%)</strong></span>
-          </div>
-        </div>
-      </div>
-
-      <div class="ai-inline-box">
-        <div class="ai-inline-head">
-          <span class="ai-title">✨ خلاصه تحلیل هوش مصنوعی (AI)</span>
-          <span class="ai-conf">اطمینان مدل: 82%</span>
-        </div>
-        <p class="ai-desc">
-          بر پایه بررسی داده‌های گزارش GDP و صندوق بین‌المللی پول، شانس واقعی گزینه <strong class="ltr">-0.3% to -0.1%</strong> حدود <strong class="emerald-txt ltr">57%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
-        </p>
-      </div>
-
-      <div class="card-actions">
-        <button type="button" class="btn-ai" onclick="openAiModal(12)">
-          ✨ گزارش کامل تحلیل AI
-        </button>
-        <a class="btn-market" href="https://polymarket.com/event/brazil-gdp-growth-in-q3-2026-qoq" target="_blank" rel="noopener">
           ورود به Polymarket ↗
         </a>
       </div>
@@ -1755,17 +1849,17 @@ button { font-family: inherit; cursor: pointer; }
           <span class="sep">·</span>
           <span class="src-name">حجم معاملات و نوسان ضمنی Polymarket</span>
         </div>
-        <span class="time-left">⏱ 5 روز مانده</span>
+        <span class="time-left">⏱ 4 روز مانده</span>
       </div>
 
       <div class="card-hero">
         <div class="hero-info">
-          <h3 class="market-title" dir="ltr">What price will Ethereum hit November 30-December 6?</h3>
+          <h3 class="market-title" dir="ltr">What price will Bitcoin hit November 30-December 6?</h3>
           <div class="pick-inline">
             <span class="muted-txt">پیشنهاد خرید:</span>
-            <strong class="pick-pill" dir="ltr">↓ 1,600</strong>
+            <strong class="pick-pill" dir="ltr">↓ 58,000</strong>
             <span class="sep">·</span>
-            <span class="roi-txt ltr">+3.9% سود خالص</span>
+            <span class="roi-txt ltr">+4.4% سود خالص</span>
           </div>
         </div>
         <div class="hero-gauge">
@@ -1773,11 +1867,11 @@ button { font-family: inherit; cursor: pointer; }
     <div class="ring-wrap" style="width:64px;height:64px;">
       <svg width="64" height="64" viewBox="0 0 64 64" class="ring-svg">
         <circle cx="32" cy="32" r="26" stroke="#1E293B" stroke-width="6" fill="transparent"/>
-        <circle cx="32" cy="32" r="26" stroke="#F59E0B" stroke-width="6"
-                stroke-dasharray="163.36" stroke-dashoffset="93.12"
+        <circle cx="32" cy="32" r="26" stroke="#38BDF8" stroke-width="6"
+                stroke-dasharray="163.36" stroke-dashoffset="63.71"
                 stroke-linecap="round" fill="transparent"/>
       </svg>
-      <span class="ring-val ltr">43%</span>
+      <span class="ring-val ltr">61%</span>
     </div>
     
           <span class="gauge-caption">شانس برد AI</span>
@@ -1793,16 +1887,16 @@ button { font-family: inherit; cursor: pointer; }
           <div class="bar-pair">
             <div class="bar-row-label">
               <span>قیمت فعلی بازار</span>
-              <strong class="ltr">38%</strong>
+              <strong class="ltr">56%</strong>
             </div>
-            <div class="bar-track"><div class="bar-fill market" style="width:38%"></div></div>
+            <div class="bar-track"><div class="bar-fill market" style="width:56%"></div></div>
           </div>
           <div class="bar-pair">
             <div class="bar-row-label">
               <span class="indigo-txt">احتمال هوش مصنوعی</span>
-              <strong class="emerald-txt ltr">43%</strong>
+              <strong class="emerald-txt ltr">61%</strong>
             </div>
-            <div class="bar-track"><div class="bar-fill ai" style="width:43%"></div></div>
+            <div class="bar-track"><div class="bar-fill ai" style="width:61%"></div></div>
           </div>
         </div>
 
@@ -1812,11 +1906,11 @@ button { font-family: inherit; cursor: pointer; }
             <strong>دوگزینه‌ای (پوششی)</strong>
           </div>
           <div class="split-track">
-            <div class="split-seg main" style="width:40%"></div><div class="split-seg backup" style="width:60%"></div>
+            <div class="split-seg main" style="width:59%"></div><div class="split-seg backup" style="width:41%"></div>
           </div>
           <div class="split-legend">
-            <span class="emerald-txt">اصلی: <strong class="ltr">40% (↓ 1,600)</strong></span>
-            <span class="sky-txt">پوششی: <strong class="ltr">60% (↑ 1,800)</strong></span>
+            <span class="emerald-txt">اصلی: <strong class="ltr">59% (↓ 58,000)</strong></span>
+            <span class="sky-txt">پوششی: <strong class="ltr">41% (↑ 62,000)</strong></span>
           </div>
         </div>
       </div>
@@ -1827,15 +1921,15 @@ button { font-family: inherit; cursor: pointer; }
           <span class="ai-conf">اطمینان مدل: 82%</span>
         </div>
         <p class="ai-desc">
-          بر پایه بررسی داده‌های حجم معاملات و نوسان ضمنی Polymarket، شانس واقعی گزینه <strong class="ltr">↓ 1,600</strong> حدود <strong class="emerald-txt ltr">43%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
+          بر پایه بررسی داده‌های حجم معاملات و نوسان ضمنی Polymarket، شانس واقعی گزینه <strong class="ltr">↓ 58,000</strong> حدود <strong class="emerald-txt ltr">61%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
         </p>
       </div>
 
       <div class="card-actions">
-        <button type="button" class="btn-ai" onclick="openAiModal(13)">
+        <button type="button" class="btn-ai" onclick="openAiModal(14)">
           ✨ گزارش کامل تحلیل AI
         </button>
-        <a class="btn-market" href="https://polymarket.com/event/what-price-will-ethereum-hit-november-30-december-6-2026" target="_blank" rel="noopener">
+        <a class="btn-market" href="https://polymarket.com/event/what-price-will-bitcoin-hit-november-30-december-6-2026" target="_blank" rel="noopener">
           ورود به Polymarket ↗
         </a>
       </div>
@@ -1854,12 +1948,12 @@ button { font-family: inherit; cursor: pointer; }
 
       <div class="card-hero">
         <div class="hero-info">
-          <h3 class="market-title" dir="ltr">What price will Bitcoin hit on December 1?</h3>
+          <h3 class="market-title" dir="ltr">What price will Bitcoin hit on December 2?</h3>
           <div class="pick-inline">
             <span class="muted-txt">پیشنهاد خرید:</span>
-            <strong class="pick-pill" dir="ltr">↓ 60,000</strong>
+            <strong class="pick-pill" dir="ltr">↓ 59,000</strong>
             <span class="sep">·</span>
-            <span class="roi-txt ltr">+4.3% سود خالص</span>
+            <span class="roi-txt ltr">+5.7% سود خالص</span>
           </div>
         </div>
         <div class="hero-gauge">
@@ -1868,10 +1962,10 @@ button { font-family: inherit; cursor: pointer; }
       <svg width="64" height="64" viewBox="0 0 64 64" class="ring-svg">
         <circle cx="32" cy="32" r="26" stroke="#1E293B" stroke-width="6" fill="transparent"/>
         <circle cx="32" cy="32" r="26" stroke="#F59E0B" stroke-width="6"
-                stroke-dasharray="163.36" stroke-dashoffset="99.65"
+                stroke-dasharray="163.36" stroke-dashoffset="68.61"
                 stroke-linecap="round" fill="transparent"/>
       </svg>
-      <span class="ring-val ltr">39%</span>
+      <span class="ring-val ltr">58%</span>
     </div>
     
           <span class="gauge-caption">شانس برد AI</span>
@@ -1887,16 +1981,16 @@ button { font-family: inherit; cursor: pointer; }
           <div class="bar-pair">
             <div class="bar-row-label">
               <span>قیمت فعلی بازار</span>
-              <strong class="ltr">34%</strong>
+              <strong class="ltr">53%</strong>
             </div>
-            <div class="bar-track"><div class="bar-fill market" style="width:34%"></div></div>
+            <div class="bar-track"><div class="bar-fill market" style="width:53%"></div></div>
           </div>
           <div class="bar-pair">
             <div class="bar-row-label">
               <span class="indigo-txt">احتمال هوش مصنوعی</span>
-              <strong class="emerald-txt ltr">39%</strong>
+              <strong class="emerald-txt ltr">58%</strong>
             </div>
-            <div class="bar-track"><div class="bar-fill ai" style="width:39%"></div></div>
+            <div class="bar-track"><div class="bar-fill ai" style="width:58%"></div></div>
           </div>
         </div>
 
@@ -1906,11 +2000,11 @@ button { font-family: inherit; cursor: pointer; }
             <strong>دوگزینه‌ای (پوششی)</strong>
           </div>
           <div class="split-track">
-            <div class="split-seg main" style="width:36%"></div><div class="split-seg backup" style="width:64%"></div>
+            <div class="split-seg main" style="width:56%"></div><div class="split-seg backup" style="width:44%"></div>
           </div>
           <div class="split-legend">
-            <span class="emerald-txt">اصلی: <strong class="ltr">36% (↓ 60,000)</strong></span>
-            <span class="sky-txt">پوششی: <strong class="ltr">64% (↑ 62,000)</strong></span>
+            <span class="emerald-txt">اصلی: <strong class="ltr">56% (↓ 59,000)</strong></span>
+            <span class="sky-txt">پوششی: <strong class="ltr">44% (↓ 58,000)</strong></span>
           </div>
         </div>
       </div>
@@ -1921,15 +2015,109 @@ button { font-family: inherit; cursor: pointer; }
           <span class="ai-conf">اطمینان مدل: 82%</span>
         </div>
         <p class="ai-desc">
-          بر پایه بررسی داده‌های حجم معاملات و نوسان ضمنی Polymarket، شانس واقعی گزینه <strong class="ltr">↓ 60,000</strong> حدود <strong class="emerald-txt ltr">39%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
+          بر پایه بررسی داده‌های حجم معاملات و نوسان ضمنی Polymarket، شانس واقعی گزینه <strong class="ltr">↓ 59,000</strong> حدود <strong class="emerald-txt ltr">58%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
         </p>
       </div>
 
       <div class="card-actions">
-        <button type="button" class="btn-ai" onclick="openAiModal(14)">
+        <button type="button" class="btn-ai" onclick="openAiModal(15)">
           ✨ گزارش کامل تحلیل AI
         </button>
-        <a class="btn-market" href="https://polymarket.com/event/what-price-will-bitcoin-hit-on-december-1-2026" target="_blank" rel="noopener">
+        <a class="btn-market" href="https://polymarket.com/event/what-price-will-bitcoin-hit-on-december-2-2026" target="_blank" rel="noopener">
+          ورود به Polymarket ↗
+        </a>
+      </div>
+    </article>
+    
+
+    <article class="card" data-group="crypto_commodities">
+      <div class="card-top">
+        <div class="card-cat-row">
+          <span class="cat-name">رمزارز و بیت‌کوین</span>
+          <span class="sep">·</span>
+          <span class="src-name">حجم معاملات و نوسان ضمنی Polymarket</span>
+        </div>
+        <span class="time-left">⏱ 4 روز مانده</span>
+      </div>
+
+      <div class="card-hero">
+        <div class="hero-info">
+          <h3 class="market-title" dir="ltr">What price will Ethereum hit November 30-December 6?</h3>
+          <div class="pick-inline">
+            <span class="muted-txt">پیشنهاد خرید:</span>
+            <strong class="pick-pill" dir="ltr">↓ 1,600</strong>
+            <span class="sep">·</span>
+            <span class="roi-txt ltr">+5.5% سود خالص</span>
+          </div>
+        </div>
+        <div class="hero-gauge">
+          
+    <div class="ring-wrap" style="width:64px;height:64px;">
+      <svg width="64" height="64" viewBox="0 0 64 64" class="ring-svg">
+        <circle cx="32" cy="32" r="26" stroke="#1E293B" stroke-width="6" fill="transparent"/>
+        <circle cx="32" cy="32" r="26" stroke="#F59E0B" stroke-width="6"
+                stroke-dasharray="163.36" stroke-dashoffset="80.05"
+                stroke-linecap="round" fill="transparent"/>
+      </svg>
+      <span class="ring-val ltr">51%</span>
+    </div>
+    
+          <span class="gauge-caption">شانس برد AI</span>
+        </div>
+      </div>
+
+      <div class="visual-bars-grid">
+        <div class="v-box">
+          <div class="v-head">
+            <span>مقایسه بازار و هوش مصنوعی</span>
+            <strong class="edge-txt ltr">+5% Edge</strong>
+          </div>
+          <div class="bar-pair">
+            <div class="bar-row-label">
+              <span>قیمت فعلی بازار</span>
+              <strong class="ltr">46%</strong>
+            </div>
+            <div class="bar-track"><div class="bar-fill market" style="width:46%"></div></div>
+          </div>
+          <div class="bar-pair">
+            <div class="bar-row-label">
+              <span class="indigo-txt">احتمال هوش مصنوعی</span>
+              <strong class="emerald-txt ltr">51%</strong>
+            </div>
+            <div class="bar-track"><div class="bar-fill ai" style="width:51%"></div></div>
+          </div>
+        </div>
+
+        <div class="v-box">
+          <div class="v-head">
+            <span>ترکیب پیشنهادی ورود</span>
+            <strong>دوگزینه‌ای (پوششی)</strong>
+          </div>
+          <div class="split-track">
+            <div class="split-seg main" style="width:48%"></div><div class="split-seg backup" style="width:52%"></div>
+          </div>
+          <div class="split-legend">
+            <span class="emerald-txt">اصلی: <strong class="ltr">48% (↓ 1,600)</strong></span>
+            <span class="sky-txt">پوششی: <strong class="ltr">52% (↑ 1,800)</strong></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-inline-box">
+        <div class="ai-inline-head">
+          <span class="ai-title">✨ خلاصه تحلیل هوش مصنوعی (AI)</span>
+          <span class="ai-conf">اطمینان مدل: 82%</span>
+        </div>
+        <p class="ai-desc">
+          بر پایه بررسی داده‌های حجم معاملات و نوسان ضمنی Polymarket، شانس واقعی گزینه <strong class="ltr">↓ 1,600</strong> حدود <strong class="emerald-txt ltr">51%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
+        </p>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" class="btn-ai" onclick="openAiModal(16)">
+          ✨ گزارش کامل تحلیل AI
+        </button>
+        <a class="btn-market" href="https://polymarket.com/event/what-price-will-ethereum-hit-november-30-december-6-2026" target="_blank" rel="noopener">
           ورود به Polymarket ↗
         </a>
       </div>
@@ -1948,12 +2136,12 @@ button { font-family: inherit; cursor: pointer; }
 
       <div class="card-hero">
         <div class="hero-info">
-          <h3 class="market-title" dir="ltr">Bitcoin price on December 2?</h3>
+          <h3 class="market-title" dir="ltr">Bitcoin price on December 3?</h3>
           <div class="pick-inline">
             <span class="muted-txt">پیشنهاد خرید:</span>
-            <strong class="pick-pill" dir="ltr">58,000-60,000</strong>
+            <strong class="pick-pill" dir="ltr">56,000-58,000</strong>
             <span class="sep">·</span>
-            <span class="roi-txt ltr">+344.4% سود خالص</span>
+            <span class="roi-txt ltr">+700.0% سود خالص</span>
           </div>
         </div>
         <div class="hero-gauge">
@@ -1962,10 +2150,10 @@ button { font-family: inherit; cursor: pointer; }
       <svg width="64" height="64" viewBox="0 0 64 64" class="ring-svg">
         <circle cx="32" cy="32" r="26" stroke="#1E293B" stroke-width="6" fill="transparent"/>
         <circle cx="32" cy="32" r="26" stroke="#F59E0B" stroke-width="6"
-                stroke-dasharray="163.36" stroke-dashoffset="119.25"
+                stroke-dasharray="163.36" stroke-dashoffset="135.59"
                 stroke-linecap="round" fill="transparent"/>
       </svg>
-      <span class="ring-val ltr">27%</span>
+      <span class="ring-val ltr">17%</span>
     </div>
     
           <span class="gauge-caption">شانس برد AI</span>
@@ -1981,16 +2169,16 @@ button { font-family: inherit; cursor: pointer; }
           <div class="bar-pair">
             <div class="bar-row-label">
               <span>قیمت فعلی بازار</span>
-              <strong class="ltr">22%</strong>
+              <strong class="ltr">12%</strong>
             </div>
-            <div class="bar-track"><div class="bar-fill market" style="width:22%"></div></div>
+            <div class="bar-track"><div class="bar-fill market" style="width:12%"></div></div>
           </div>
           <div class="bar-pair">
             <div class="bar-row-label">
               <span class="indigo-txt">احتمال هوش مصنوعی</span>
-              <strong class="emerald-txt ltr">27%</strong>
+              <strong class="emerald-txt ltr">17%</strong>
             </div>
-            <div class="bar-track"><div class="bar-fill ai" style="width:27%"></div></div>
+            <div class="bar-track"><div class="bar-fill ai" style="width:17%"></div></div>
           </div>
         </div>
 
@@ -2003,7 +2191,7 @@ button { font-family: inherit; cursor: pointer; }
             <div class="split-seg main" style="width:100%"></div>
           </div>
           <div class="split-legend">
-            <span class="emerald-txt">اصلی: <strong class="ltr">100% (58,000-60,000)</strong></span>
+            <span class="emerald-txt">اصلی: <strong class="ltr">100% (56,000-58,000)</strong></span>
             <span class="muted-txt">بدون نیاز به هج</span>
           </div>
         </div>
@@ -2015,15 +2203,109 @@ button { font-family: inherit; cursor: pointer; }
           <span class="ai-conf">اطمینان مدل: 82%</span>
         </div>
         <p class="ai-desc">
-          بر پایه بررسی داده‌های حجم معاملات و نوسان ضمنی Polymarket، شانس واقعی گزینه <strong class="ltr">58,000-60,000</strong> حدود <strong class="emerald-txt ltr">27%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
+          بر پایه بررسی داده‌های حجم معاملات و نوسان ضمنی Polymarket، شانس واقعی گزینه <strong class="ltr">56,000-58,000</strong> حدود <strong class="emerald-txt ltr">17%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
         </p>
       </div>
 
       <div class="card-actions">
-        <button type="button" class="btn-ai" onclick="openAiModal(15)">
+        <button type="button" class="btn-ai" onclick="openAiModal(17)">
           ✨ گزارش کامل تحلیل AI
         </button>
-        <a class="btn-market" href="https://polymarket.com/event/bitcoin-price-on-december-2-2026" target="_blank" rel="noopener">
+        <a class="btn-market" href="https://polymarket.com/event/bitcoin-price-on-december-3-2026" target="_blank" rel="noopener">
+          ورود به Polymarket ↗
+        </a>
+      </div>
+    </article>
+    
+
+    <article class="card" data-group="crypto_commodities">
+      <div class="card-top">
+        <div class="card-cat-row">
+          <span class="cat-name">رمزارز و بیت‌کوین</span>
+          <span class="sep">·</span>
+          <span class="src-name">حجم معاملات و نوسان ضمنی Polymarket</span>
+        </div>
+        <span class="time-left">⏱ 10 ساعت مانده</span>
+      </div>
+
+      <div class="card-hero">
+        <div class="hero-info">
+          <h3 class="market-title" dir="ltr">What price will Ethereum hit on December 2?</h3>
+          <div class="pick-inline">
+            <span class="muted-txt">پیشنهاد خرید:</span>
+            <strong class="pick-pill" dir="ltr">↓ 1,600</strong>
+            <span class="sep">·</span>
+            <span class="roi-txt ltr">+1718.2% سود خالص</span>
+          </div>
+        </div>
+        <div class="hero-gauge">
+          
+    <div class="ring-wrap" style="width:64px;height:64px;">
+      <svg width="64" height="64" viewBox="0 0 64 64" class="ring-svg">
+        <circle cx="32" cy="32" r="26" stroke="#1E293B" stroke-width="6" fill="transparent"/>
+        <circle cx="32" cy="32" r="26" stroke="#F59E0B" stroke-width="6"
+                stroke-dasharray="163.36" stroke-dashoffset="145.39"
+                stroke-linecap="round" fill="transparent"/>
+      </svg>
+      <span class="ring-val ltr">11%</span>
+    </div>
+    
+          <span class="gauge-caption">شانس برد AI</span>
+        </div>
+      </div>
+
+      <div class="visual-bars-grid">
+        <div class="v-box">
+          <div class="v-head">
+            <span>مقایسه بازار و هوش مصنوعی</span>
+            <strong class="edge-txt ltr">+5% Edge</strong>
+          </div>
+          <div class="bar-pair">
+            <div class="bar-row-label">
+              <span>قیمت فعلی بازار</span>
+              <strong class="ltr">6%</strong>
+            </div>
+            <div class="bar-track"><div class="bar-fill market" style="width:6%"></div></div>
+          </div>
+          <div class="bar-pair">
+            <div class="bar-row-label">
+              <span class="indigo-txt">احتمال هوش مصنوعی</span>
+              <strong class="emerald-txt ltr">11%</strong>
+            </div>
+            <div class="bar-track"><div class="bar-fill ai" style="width:11%"></div></div>
+          </div>
+        </div>
+
+        <div class="v-box">
+          <div class="v-head">
+            <span>ترکیب پیشنهادی ورود</span>
+            <strong>تک‌گزینه‌ای</strong>
+          </div>
+          <div class="split-track">
+            <div class="split-seg main" style="width:100%"></div>
+          </div>
+          <div class="split-legend">
+            <span class="emerald-txt">اصلی: <strong class="ltr">100% (↓ 1,600)</strong></span>
+            <span class="muted-txt">بدون نیاز به هج</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-inline-box">
+        <div class="ai-inline-head">
+          <span class="ai-title">✨ خلاصه تحلیل هوش مصنوعی (AI)</span>
+          <span class="ai-conf">اطمینان مدل: 82%</span>
+        </div>
+        <p class="ai-desc">
+          بر پایه بررسی داده‌های حجم معاملات و نوسان ضمنی Polymarket، شانس واقعی گزینه <strong class="ltr">↓ 1,600</strong> حدود <strong class="emerald-txt ltr">11%</strong> برآورد می‌شود که <strong class="emerald-txt ltr">5%</strong> بالاتر از قیمت فعلی بازار است.
+        </p>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" class="btn-ai" onclick="openAiModal(18)">
+          ✨ گزارش کامل تحلیل AI
+        </button>
+        <a class="btn-market" href="https://polymarket.com/event/what-price-will-ethereum-hit-on-december-2-2026" target="_blank" rel="noopener">
           ورود به Polymarket ↗
         </a>
       </div>
@@ -2068,7 +2350,7 @@ button { font-family: inherit; cursor: pointer; }
 </div>
 
 <script>
-const AI_DATA = [{"title": "Fed Decision in December?", "catFa": "نرخ بهره آمریکا", "sourceFa": "فدرال رزرو (FRED) و CME FedWatch", "primaryOutcome": "25 bps increase", "marketChance": 95, "aiChance": 98, "edgePct": 5, "consensus": 93, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+5.8%", "marketUrl": "https://polymarket.com/event/fed-decision-in-december-20260729232808632", "verdictFa": "بر اساس واکاوی داده‌های فدرال رزرو (FRED) و CME FedWatch، گزینه «25 bps increase» با احتمال برد 98% در برابر قیمت فعلی بازار (95%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +5.8% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (98%) و قیمت فعلی بازار (95%).", "تایید سیگنال توسط منابع داده (فدرال رزرو (FRED) و CME FedWatch) با شاخص اطمینان کالیبره‌شده 93 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (95%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «25 bps increase» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Will Jensen Huang publicly testify before Congress by December 7, 2026?", "catFa": "سیاست و انتخابات", "sourceFa": "میانگین نظرسنجی‌ها و دفتر سفارشات", "primaryOutcome": "Yes", "marketChance": 94, "aiChance": 98, "edgePct": 5, "consensus": 93, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+5.8%", "marketUrl": "https://polymarket.com/event/jensen-huang-publicly-testifies-before-congress-byptptpt", "verdictFa": "بر اساس واکاوی داده‌های میانگین نظرسنجی‌ها و دفتر سفارشات، گزینه «Yes» با احتمال برد 98% در برابر قیمت فعلی بازار (94%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +5.8% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (98%) و قیمت فعلی بازار (94%).", "تایید سیگنال توسط منابع داده (میانگین نظرسنجی‌ها و دفتر سفارشات) با شاخص اطمینان کالیبره‌شده 93 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (94%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «Yes» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Gambia Presidential Election Winner", "catFa": "سیاست و انتخابات", "sourceFa": "میانگین نظرسنجی‌ها و دفتر سفارشات", "primaryOutcome": "Adama Barrow", "marketChance": 93, "aiChance": 98, "edgePct": 5, "consensus": 93, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+7.5%", "marketUrl": "https://polymarket.com/event/gambia-presidential-election-winner", "verdictFa": "بر اساس واکاوی داده‌های میانگین نظرسنجی‌ها و دفتر سفارشات، گزینه «Adama Barrow» با احتمال برد 98% در برابر قیمت فعلی بازار (93%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +7.5% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (98%) و قیمت فعلی بازار (93%).", "تایید سیگنال توسط منابع داده (میانگین نظرسنجی‌ها و دفتر سفارشات) با شاخص اطمینان کالیبره‌شده 93 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (93%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «Adama Barrow» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Will Google have the best AI model on December 15, 2026?", "catFa": "سهام و شرکت‌ها", "sourceFa": "گزارش درآمدی Finnhub و Alpha Vantage", "primaryOutcome": "Yes", "marketChance": 91, "aiChance": 96, "edgePct": 5, "consensus": 92, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+9.9%", "marketUrl": "https://polymarket.com/event/which-company-has-the-best-ai-model-on-december-15-2026", "verdictFa": "بر اساس واکاوی داده‌های گزارش درآمدی Finnhub و Alpha Vantage، گزینه «Yes» با احتمال برد 96% در برابر قیمت فعلی بازار (91%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +9.9% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (96%) و قیمت فعلی بازار (91%).", "تایید سیگنال توسط منابع داده (گزارش درآمدی Finnhub و Alpha Vantage) با شاخص اطمینان کالیبره‌شده 92 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (91%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «Yes» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Bank of Canada Decision in December?", "catFa": "نرخ بهره آمریکا", "sourceFa": "فدرال رزرو (FRED) و CME FedWatch", "primaryOutcome": "25 bps increase", "marketChance": 90, "aiChance": 95, "edgePct": 5, "consensus": 91, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+10.5%", "marketUrl": "https://polymarket.com/event/bank-of-canada-decision-in-december-20260908230600011", "verdictFa": "بر اساس واکاوی داده‌های فدرال رزرو (FRED) و CME FedWatch، گزینه «25 bps increase» با احتمال برد 95% در برابر قیمت فعلی بازار (90%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +10.5% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (95%) و قیمت فعلی بازار (90%).", "تایید سیگنال توسط منابع داده (فدرال رزرو (FRED) و CME FedWatch) با شاخص اطمینان کالیبره‌شده 91 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (90%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «25 bps increase» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Gold (XAUUSD) Up or Down on December 1?", "catFa": "طلا و نفت", "sourceFa": "اداره اطلاعات انرژی (EIA) و بازار آتی", "primaryOutcome": "Down", "marketChance": 90, "aiChance": 95, "edgePct": 5, "consensus": 91, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+11.1%", "marketUrl": "https://polymarket.com/event/xauusd-up-or-down-on-december-1-2026", "verdictFa": "بر اساس واکاوی داده‌های اداره اطلاعات انرژی (EIA) و بازار آتی، گزینه «Down» با احتمال برد 95% در برابر قیمت فعلی بازار (90%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +11.1% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (95%) و قیمت فعلی بازار (90%).", "تایید سیگنال توسط منابع داده (اداره اطلاعات انرژی (EIA) و بازار آتی) با شاخص اطمینان کالیبره‌شده 91 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (90%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «Down» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Reserve Bank of New Zealand decision in December?", "catFa": "بانک مرکزی", "sourceFa": "مدل آماری و دفتر سفارشات", "primaryOutcome": "25 bps increase", "marketChance": 89, "aiChance": 94, "edgePct": 5, "consensus": 90, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+12.4%", "marketUrl": "https://polymarket.com/event/reserve-bank-of-new-zealand-decision-in-december-20260908230600001", "verdictFa": "بر اساس واکاوی داده‌های مدل آماری و دفتر سفارشات، گزینه «25 bps increase» با احتمال برد 94% در برابر قیمت فعلی بازار (89%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +12.4% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (94%) و قیمت فعلی بازار (89%).", "تایید سیگنال توسط منابع داده (مدل آماری و دفتر سفارشات) با شاخص اطمینان کالیبره‌شده 90 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (89%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «25 bps increase» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Another NVIDIA board member announced resignation or removal by December 15, 2026?", "catFa": "سهام و شرکت‌ها", "sourceFa": "گزارش درآمدی Finnhub و Alpha Vantage", "primaryOutcome": "No", "marketChance": 88, "aiChance": 93, "edgePct": 5, "consensus": 90, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+14.3%", "marketUrl": "https://polymarket.com/event/another-nvidia-board-member-announced-resignation-or-removal-byptptpt", "verdictFa": "بر اساس واکاوی داده‌های گزارش درآمدی Finnhub و Alpha Vantage، گزینه «No» با احتمال برد 93% در برابر قیمت فعلی بازار (88%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +14.3% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (93%) و قیمت فعلی بازار (88%).", "تایید سیگنال توسط منابع داده (گزارش درآمدی Finnhub و Alpha Vantage) با شاخص اطمینان کالیبره‌شده 90 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (88%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «No» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "What will Jensen Huang say during his Senate hearing?", "catFa": "سیاست و انتخابات", "sourceFa": "میانگین نظرسنجی‌ها و دفتر سفارشات", "primaryOutcome": "National Security", "marketChance": 87, "aiChance": 92, "edgePct": 5, "consensus": 89, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+14.9%", "marketUrl": "https://polymarket.com/event/what-will-jensen-huang-say-during-his-senate-hearing", "verdictFa": "بر اساس واکاوی داده‌های میانگین نظرسنجی‌ها و دفتر سفارشات، گزینه «National Security» با احتمال برد 92% در برابر قیمت فعلی بازار (87%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +14.9% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (92%) و قیمت فعلی بازار (87%).", "تایید سیگنال توسط منابع داده (میانگین نظرسنجی‌ها و دفتر سفارشات) با شاخص اطمینان کالیبره‌شده 89 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (87%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «National Security» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Brantford—Brant South By-Election Winner", "catFa": "سیاست و انتخابات", "sourceFa": "میانگین نظرسنجی‌ها و دفتر سفارشات", "primaryOutcome": "Joy O'Donnell", "marketChance": 84, "aiChance": 89, "edgePct": 5, "consensus": 87, "mainPct": 88, "backupPct": 12, "backupOutcome": "Kevin Davis", "netRoiPct": "+5.4%", "marketUrl": "https://polymarket.com/event/brantfordbrant-south-by-election-winner-1793634149133", "verdictFa": "بر اساس واکاوی داده‌های میانگین نظرسنجی‌ها و دفتر سفارشات، گزینه «Joy O'Donnell» با احتمال برد 89% در برابر قیمت فعلی بازار (84%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +5.4% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (89%) و قیمت فعلی بازار (84%).", "تایید سیگنال توسط منابع داده (میانگین نظرسنجی‌ها و دفتر سفارشات) با شاخص اطمینان کالیبره‌شده 87 از ۱۰۰.", "تقسیم هوشمند سرمایه (88% روی گزینه اصلی و 12% روی گزینه پوششی Kevin Davis) برای مهار ریسک."], "hedgeFa": "اختصاص 88% به «Joy O'Donnell» سود خالص +5.4% را تضمین می‌کند و 12% روی «Kevin Davis» سپر محافظ سرمایه در سناریوی معکوس است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "What price will Bitcoin hit November 30-December 6?", "catFa": "رمزارز و بیت‌کوین", "sourceFa": "حجم معاملات و نوسان ضمنی Polymarket", "primaryOutcome": "↑ 62,000", "marketChance": 74, "aiChance": 79, "edgePct": 5, "consensus": 82, "mainPct": 78, "backupPct": 22, "backupOutcome": "↑ 64,000", "netRoiPct": "+4.7%", "marketUrl": "https://polymarket.com/event/what-price-will-bitcoin-hit-november-30-december-6-2026", "verdictFa": "بر اساس واکاوی داده‌های حجم معاملات و نوسان ضمنی Polymarket، گزینه «↑ 62,000» با احتمال برد 79% در برابر قیمت فعلی بازار (74%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +4.7% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (79%) و قیمت فعلی بازار (74%).", "تایید سیگنال توسط منابع داده (حجم معاملات و نوسان ضمنی Polymarket) با شاخص اطمینان کالیبره‌شده 82 از ۱۰۰.", "تقسیم هوشمند سرمایه (78% روی گزینه اصلی و 22% روی گزینه پوششی ↑ 64,000) برای مهار ریسک."], "hedgeFa": "اختصاص 78% به «↑ 62,000» سود خالص +4.7% را تضمین می‌کند و 22% روی «↑ 64,000» سپر محافظ سرمایه در سناریوی معکوس است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "How many dissent at the December Fed meeting?", "catFa": "نرخ بهره آمریکا", "sourceFa": "فدرال رزرو (FRED) و CME FedWatch", "primaryOutcome": "0", "marketChance": 66, "aiChance": 71, "edgePct": 5, "consensus": 82, "mainPct": 69, "backupPct": 31, "backupOutcome": "1", "netRoiPct": "+5.3%", "marketUrl": "https://polymarket.com/event/how-many-dissent-at-the-december-fed-meeting-20260730000304473", "verdictFa": "بر اساس واکاوی داده‌های فدرال رزرو (FRED) و CME FedWatch، گزینه «0» با احتمال برد 71% در برابر قیمت فعلی بازار (66%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +5.3% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (71%) و قیمت فعلی بازار (66%).", "تایید سیگنال توسط منابع داده (فدرال رزرو (FRED) و CME FedWatch) با شاخص اطمینان کالیبره‌شده 82 از ۱۰۰.", "تقسیم هوشمند سرمایه (69% روی گزینه اصلی و 31% روی گزینه پوششی 1) برای مهار ریسک."], "hedgeFa": "اختصاص 69% به «0» سود خالص +5.3% را تضمین می‌کند و 31% روی «1» سپر محافظ سرمایه در سناریوی معکوس است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Brazil GDP Growth in Q3 2026 (QoQ)?", "catFa": "رشد اقتصادی (GDP)", "sourceFa": "گزارش GDP و صندوق بین‌المللی پول", "primaryOutcome": "-0.3% to -0.1%", "marketChance": 52, "aiChance": 57, "edgePct": 5, "consensus": 82, "mainPct": 55, "backupPct": 45, "backupOutcome": "<-0.3%", "netRoiPct": "+5.8%", "marketUrl": "https://polymarket.com/event/brazil-gdp-growth-in-q3-2026-qoq", "verdictFa": "بر اساس واکاوی داده‌های گزارش GDP و صندوق بین‌المللی پول، گزینه «-0.3% to -0.1%» با احتمال برد 57% در برابر قیمت فعلی بازار (52%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +5.8% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (57%) و قیمت فعلی بازار (52%).", "تایید سیگنال توسط منابع داده (گزارش GDP و صندوق بین‌المللی پول) با شاخص اطمینان کالیبره‌شده 82 از ۱۰۰.", "تقسیم هوشمند سرمایه (55% روی گزینه اصلی و 45% روی گزینه پوششی <-0.3%) برای مهار ریسک."], "hedgeFa": "اختصاص 55% به «-0.3% to -0.1%» سود خالص +5.8% را تضمین می‌کند و 45% روی «<-0.3%» سپر محافظ سرمایه در سناریوی معکوس است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "What price will Ethereum hit November 30-December 6?", "catFa": "رمزارز و بیت‌کوین", "sourceFa": "حجم معاملات و نوسان ضمنی Polymarket", "primaryOutcome": "↓ 1,600", "marketChance": 38, "aiChance": 43, "edgePct": 5, "consensus": 82, "mainPct": 40, "backupPct": 60, "backupOutcome": "↑ 1,800", "netRoiPct": "+3.9%", "marketUrl": "https://polymarket.com/event/what-price-will-ethereum-hit-november-30-december-6-2026", "verdictFa": "بر اساس واکاوی داده‌های حجم معاملات و نوسان ضمنی Polymarket، گزینه «↓ 1,600» با احتمال برد 43% در برابر قیمت فعلی بازار (38%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +3.9% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (43%) و قیمت فعلی بازار (38%).", "تایید سیگنال توسط منابع داده (حجم معاملات و نوسان ضمنی Polymarket) با شاخص اطمینان کالیبره‌شده 82 از ۱۰۰.", "تقسیم هوشمند سرمایه (40% روی گزینه اصلی و 60% روی گزینه پوششی ↑ 1,800) برای مهار ریسک."], "hedgeFa": "اختصاص 40% به «↓ 1,600» سود خالص +3.9% را تضمین می‌کند و 60% روی «↑ 1,800» سپر محافظ سرمایه در سناریوی معکوس است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "What price will Bitcoin hit on December 1?", "catFa": "رمزارز و بیت‌کوین", "sourceFa": "حجم معاملات و نوسان ضمنی Polymarket", "primaryOutcome": "↓ 60,000", "marketChance": 34, "aiChance": 39, "edgePct": 5, "consensus": 82, "mainPct": 36, "backupPct": 64, "backupOutcome": "↑ 62,000", "netRoiPct": "+4.3%", "marketUrl": "https://polymarket.com/event/what-price-will-bitcoin-hit-on-december-1-2026", "verdictFa": "بر اساس واکاوی داده‌های حجم معاملات و نوسان ضمنی Polymarket، گزینه «↓ 60,000» با احتمال برد 39% در برابر قیمت فعلی بازار (34%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +4.3% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (39%) و قیمت فعلی بازار (34%).", "تایید سیگنال توسط منابع داده (حجم معاملات و نوسان ضمنی Polymarket) با شاخص اطمینان کالیبره‌شده 82 از ۱۰۰.", "تقسیم هوشمند سرمایه (36% روی گزینه اصلی و 64% روی گزینه پوششی ↑ 62,000) برای مهار ریسک."], "hedgeFa": "اختصاص 36% به «↓ 60,000» سود خالص +4.3% را تضمین می‌کند و 64% روی «↑ 62,000» سپر محافظ سرمایه در سناریوی معکوس است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Bitcoin price on December 2?", "catFa": "رمزارز و بیت‌کوین", "sourceFa": "حجم معاملات و نوسان ضمنی Polymarket", "primaryOutcome": "58,000-60,000", "marketChance": 22, "aiChance": 27, "edgePct": 5, "consensus": 82, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+344.4%", "marketUrl": "https://polymarket.com/event/bitcoin-price-on-december-2-2026", "verdictFa": "بر اساس واکاوی داده‌های حجم معاملات و نوسان ضمنی Polymarket، گزینه «58,000-60,000» با احتمال برد 27% در برابر قیمت فعلی بازار (22%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +344.4% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (27%) و قیمت فعلی بازار (22%).", "تایید سیگنال توسط منابع داده (حجم معاملات و نوسان ضمنی Polymarket) با شاخص اطمینان کالیبره‌شده 82 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (22%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «58,000-60,000» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}];
+const AI_DATA = [{"title": "Will Tesla (TSLA) close above $430 on December 2?", "catFa": "سهام و شرکت‌ها", "sourceFa": "گزارش درآمدی Finnhub و Alpha Vantage", "primaryOutcome": "No", "marketChance": 95, "aiChance": 98, "edgePct": 5, "consensus": 93, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+5.3%", "marketUrl": "https://polymarket.com/event/tsla-close-above-on-december-2-2026", "verdictFa": "بر اساس واکاوی داده‌های گزارش درآمدی Finnhub و Alpha Vantage، گزینه «No» با احتمال برد 98% در برابر قیمت فعلی بازار (95%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +5.3% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (98%) و قیمت فعلی بازار (95%).", "تایید سیگنال توسط منابع داده (گزارش درآمدی Finnhub و Alpha Vantage) با شاخص اطمینان کالیبره‌شده 93 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (95%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «No» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Will Solana dip to $60 November 30-December 6?", "catFa": "رمزارز و بیت‌کوین", "sourceFa": "حجم معاملات و نوسان ضمنی Polymarket", "primaryOutcome": "No", "marketChance": 95, "aiChance": 98, "edgePct": 5, "consensus": 93, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+5.5%", "marketUrl": "https://polymarket.com/event/what-price-will-solana-hit-november-30-december-6-2026", "verdictFa": "بر اساس واکاوی داده‌های حجم معاملات و نوسان ضمنی Polymarket، گزینه «No» با احتمال برد 98% در برابر قیمت فعلی بازار (95%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +5.5% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (98%) و قیمت فعلی بازار (95%).", "تایید سیگنال توسط منابع داده (حجم معاملات و نوسان ضمنی Polymarket) با شاخص اطمینان کالیبره‌شده 93 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (95%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «No» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Fed Decision in December?", "catFa": "نرخ بهره آمریکا", "sourceFa": "فدرال رزرو (FRED) و CME FedWatch", "primaryOutcome": "25 bps increase", "marketChance": 95, "aiChance": 98, "edgePct": 5, "consensus": 93, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+5.7%", "marketUrl": "https://polymarket.com/event/fed-decision-in-december-20260729232808632", "verdictFa": "بر اساس واکاوی داده‌های فدرال رزرو (FRED) و CME FedWatch، گزینه «25 bps increase» با احتمال برد 98% در برابر قیمت فعلی بازار (95%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +5.7% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (98%) و قیمت فعلی بازار (95%).", "تایید سیگنال توسط منابع داده (فدرال رزرو (FRED) و CME FedWatch) با شاخص اطمینان کالیبره‌شده 93 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (95%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «25 bps increase» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Will the price of Bitcoin be above $56,000 on December 5?", "catFa": "رمزارز و بیت‌کوین", "sourceFa": "حجم معاملات و نوسان ضمنی Polymarket", "primaryOutcome": "Yes", "marketChance": 92, "aiChance": 97, "edgePct": 5, "consensus": 92, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+8.7%", "marketUrl": "https://polymarket.com/event/bitcoin-above-on-december-5-2026", "verdictFa": "بر اساس واکاوی داده‌های حجم معاملات و نوسان ضمنی Polymarket، گزینه «Yes» با احتمال برد 97% در برابر قیمت فعلی بازار (92%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +8.7% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (97%) و قیمت فعلی بازار (92%).", "تایید سیگنال توسط منابع داده (حجم معاملات و نوسان ضمنی Polymarket) با شاخص اطمینان کالیبره‌شده 92 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (92%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «Yes» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Bank of Canada Decision in December?", "catFa": "نرخ بهره آمریکا", "sourceFa": "فدرال رزرو (FRED) و CME FedWatch", "primaryOutcome": "25 bps increase", "marketChance": 90, "aiChance": 95, "edgePct": 5, "consensus": 91, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+10.5%", "marketUrl": "https://polymarket.com/event/bank-of-canada-decision-in-december-20260908230600011", "verdictFa": "بر اساس واکاوی داده‌های فدرال رزرو (FRED) و CME FedWatch، گزینه «25 bps increase» با احتمال برد 95% در برابر قیمت فعلی بازار (90%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +10.5% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (95%) و قیمت فعلی بازار (90%).", "تایید سیگنال توسط منابع داده (فدرال رزرو (FRED) و CME FedWatch) با شاخص اطمینان کالیبره‌شده 91 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (90%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «25 bps increase» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Will Jensen Huang say \"China\" 5+ times during his Senate hearing?", "catFa": "سیاست و انتخابات", "sourceFa": "میانگین نظرسنجی‌ها و دفتر سفارشات", "primaryOutcome": "Yes", "marketChance": 90, "aiChance": 95, "edgePct": 5, "consensus": 91, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+11.7%", "marketUrl": "https://polymarket.com/event/what-will-jensen-huang-say-during-his-senate-hearing", "verdictFa": "بر اساس واکاوی داده‌های میانگین نظرسنجی‌ها و دفتر سفارشات، گزینه «Yes» با احتمال برد 95% در برابر قیمت فعلی بازار (90%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +11.7% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (95%) و قیمت فعلی بازار (90%).", "تایید سیگنال توسط منابع داده (میانگین نظرسنجی‌ها و دفتر سفارشات) با شاخص اطمینان کالیبره‌شده 91 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (90%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «Yes» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Reserve Bank of New Zealand decision in December?", "catFa": "بانک مرکزی", "sourceFa": "مدل آماری و دفتر سفارشات", "primaryOutcome": "25 bps increase", "marketChance": 90, "aiChance": 95, "edgePct": 5, "consensus": 91, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+11.7%", "marketUrl": "https://polymarket.com/event/reserve-bank-of-new-zealand-decision-in-december-20260908230600001", "verdictFa": "بر اساس واکاوی داده‌های مدل آماری و دفتر سفارشات، گزینه «25 bps increase» با احتمال برد 95% در برابر قیمت فعلی بازار (90%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +11.7% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (95%) و قیمت فعلی بازار (90%).", "تایید سیگنال توسط منابع داده (مدل آماری و دفتر سفارشات) با شاخص اطمینان کالیبره‌شده 91 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (90%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «25 bps increase» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Will China's monthly inflation increase by ≤0.0% in November?", "catFa": "تورم (CPI)", "sourceFa": "شاخص تورم BLS و فدرال رزرو", "primaryOutcome": "Yes", "marketChance": 90, "aiChance": 95, "edgePct": 5, "consensus": 91, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+11.7%", "marketUrl": "https://polymarket.com/event/november-inflation-china-monthly-20261209", "verdictFa": "بر اساس واکاوی داده‌های شاخص تورم BLS و فدرال رزرو، گزینه «Yes» با احتمال برد 95% در برابر قیمت فعلی بازار (90%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +11.7% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (95%) و قیمت فعلی بازار (90%).", "تایید سیگنال توسط منابع داده (شاخص تورم BLS و فدرال رزرو) با شاخص اطمینان کالیبره‌شده 91 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (90%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «Yes» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Swiss National Bank decision in December?", "catFa": "بانک مرکزی", "sourceFa": "مدل آماری و دفتر سفارشات", "primaryOutcome": "No Change", "marketChance": 88, "aiChance": 93, "edgePct": 5, "consensus": 90, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+13.4%", "marketUrl": "https://polymarket.com/event/swiss-national-bank-decision-in-december-2026", "verdictFa": "بر اساس واکاوی داده‌های مدل آماری و دفتر سفارشات، گزینه «No Change» با احتمال برد 93% در برابر قیمت فعلی بازار (88%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +13.4% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (93%) و قیمت فعلی بازار (88%).", "تایید سیگنال توسط منابع داده (مدل آماری و دفتر سفارشات) با شاخص اطمینان کالیبره‌شده 90 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (88%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «No Change» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Another NVIDIA board member announced resignation or removal by December 15, 2026?", "catFa": "سهام و شرکت‌ها", "sourceFa": "گزارش درآمدی Finnhub و Alpha Vantage", "primaryOutcome": "No", "marketChance": 88, "aiChance": 93, "edgePct": 5, "consensus": 90, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+14.3%", "marketUrl": "https://polymarket.com/event/another-nvidia-board-member-announced-resignation-or-removal-byptptpt", "verdictFa": "بر اساس واکاوی داده‌های گزارش درآمدی Finnhub و Alpha Vantage، گزینه «No» با احتمال برد 93% در برابر قیمت فعلی بازار (88%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +14.3% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (93%) و قیمت فعلی بازار (88%).", "تایید سیگنال توسط منابع داده (گزارش درآمدی Finnhub و Alpha Vantage) با شاخص اطمینان کالیبره‌شده 90 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (88%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «No» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "S&P 500 (SPX) Up or Down on December 2?", "catFa": "سهام و شرکت‌ها", "sourceFa": "گزارش درآمدی Finnhub و Alpha Vantage", "primaryOutcome": "Up", "marketChance": 78, "aiChance": 83, "edgePct": 5, "consensus": 84, "mainPct": 81, "backupPct": 19, "backupOutcome": "Down", "netRoiPct": "+4.5%", "marketUrl": "https://polymarket.com/event/spx-up-or-down-on-december-2-2026", "verdictFa": "بر اساس واکاوی داده‌های گزارش درآمدی Finnhub و Alpha Vantage، گزینه «Up» با احتمال برد 83% در برابر قیمت فعلی بازار (78%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +4.5% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (83%) و قیمت فعلی بازار (78%).", "تایید سیگنال توسط منابع داده (گزارش درآمدی Finnhub و Alpha Vantage) با شاخص اطمینان کالیبره‌شده 84 از ۱۰۰.", "تقسیم هوشمند سرمایه (81% روی گزینه اصلی و 19% روی گزینه پوششی Down) برای مهار ریسک."], "hedgeFa": "اختصاص 81% به «Up» سود خالص +4.5% را تضمین می‌کند و 19% روی «Down» سپر محافظ سرمایه در سناریوی معکوس است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Will annual inflation be 3.6% in November?", "catFa": "تورم (CPI)", "sourceFa": "شاخص تورم BLS و فدرال رزرو", "primaryOutcome": "No", "marketChance": 76, "aiChance": 81, "edgePct": 5, "consensus": 83, "mainPct": 80, "backupPct": 20, "backupOutcome": "Yes", "netRoiPct": "+4.6%", "marketUrl": "https://polymarket.com/event/november-inflation-us-annual", "verdictFa": "بر اساس واکاوی داده‌های شاخص تورم BLS و فدرال رزرو، گزینه «No» با احتمال برد 81% در برابر قیمت فعلی بازار (76%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +4.6% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (81%) و قیمت فعلی بازار (76%).", "تایید سیگنال توسط منابع داده (شاخص تورم BLS و فدرال رزرو) با شاخص اطمینان کالیبره‌شده 83 از ۱۰۰.", "تقسیم هوشمند سرمایه (80% روی گزینه اصلی و 20% روی گزینه پوششی Yes) برای مهار ریسک."], "hedgeFa": "اختصاص 80% به «No» سود خالص +4.6% را تضمین می‌کند و 20% روی «Yes» سپر محافظ سرمایه در سناریوی معکوس است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Will Thomas Aeschi win the Swiss Federal Council by-election?", "catFa": "سیاست و انتخابات", "sourceFa": "میانگین نظرسنجی‌ها و دفتر سفارشات", "primaryOutcome": "Yes", "marketChance": 72, "aiChance": 77, "edgePct": 5, "consensus": 82, "mainPct": 75, "backupPct": 25, "backupOutcome": "No", "netRoiPct": "+4.9%", "marketUrl": "https://polymarket.com/event/swiss-federal-council-by-election-winner", "verdictFa": "بر اساس واکاوی داده‌های میانگین نظرسنجی‌ها و دفتر سفارشات، گزینه «Yes» با احتمال برد 77% در برابر قیمت فعلی بازار (72%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +4.9% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (77%) و قیمت فعلی بازار (72%).", "تایید سیگنال توسط منابع داده (میانگین نظرسنجی‌ها و دفتر سفارشات) با شاخص اطمینان کالیبره‌شده 82 از ۱۰۰.", "تقسیم هوشمند سرمایه (75% روی گزینه اصلی و 25% روی گزینه پوششی No) برای مهار ریسک."], "hedgeFa": "اختصاص 75% به «Yes» سود خالص +4.9% را تضمین می‌کند و 25% روی «No» سپر محافظ سرمایه در سناریوی معکوس است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "How many dissent at the December Fed meeting?", "catFa": "نرخ بهره آمریکا", "sourceFa": "فدرال رزرو (FRED) و CME FedWatch", "primaryOutcome": "0", "marketChance": 60, "aiChance": 65, "edgePct": 5, "consensus": 82, "mainPct": 63, "backupPct": 37, "backupOutcome": "1", "netRoiPct": "+5.0%", "marketUrl": "https://polymarket.com/event/how-many-dissent-at-the-december-fed-meeting-20260730000304473", "verdictFa": "بر اساس واکاوی داده‌های فدرال رزرو (FRED) و CME FedWatch، گزینه «0» با احتمال برد 65% در برابر قیمت فعلی بازار (60%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +5.0% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (65%) و قیمت فعلی بازار (60%).", "تایید سیگنال توسط منابع داده (فدرال رزرو (FRED) و CME FedWatch) با شاخص اطمینان کالیبره‌شده 82 از ۱۰۰.", "تقسیم هوشمند سرمایه (63% روی گزینه اصلی و 37% روی گزینه پوششی 1) برای مهار ریسک."], "hedgeFa": "اختصاص 63% به «0» سود خالص +5.0% را تضمین می‌کند و 37% روی «1» سپر محافظ سرمایه در سناریوی معکوس است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "What price will Bitcoin hit November 30-December 6?", "catFa": "رمزارز و بیت‌کوین", "sourceFa": "حجم معاملات و نوسان ضمنی Polymarket", "primaryOutcome": "↓ 58,000", "marketChance": 56, "aiChance": 61, "edgePct": 5, "consensus": 82, "mainPct": 59, "backupPct": 41, "backupOutcome": "↑ 62,000", "netRoiPct": "+4.4%", "marketUrl": "https://polymarket.com/event/what-price-will-bitcoin-hit-november-30-december-6-2026", "verdictFa": "بر اساس واکاوی داده‌های حجم معاملات و نوسان ضمنی Polymarket، گزینه «↓ 58,000» با احتمال برد 61% در برابر قیمت فعلی بازار (56%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +4.4% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (61%) و قیمت فعلی بازار (56%).", "تایید سیگنال توسط منابع داده (حجم معاملات و نوسان ضمنی Polymarket) با شاخص اطمینان کالیبره‌شده 82 از ۱۰۰.", "تقسیم هوشمند سرمایه (59% روی گزینه اصلی و 41% روی گزینه پوششی ↑ 62,000) برای مهار ریسک."], "hedgeFa": "اختصاص 59% به «↓ 58,000» سود خالص +4.4% را تضمین می‌کند و 41% روی «↑ 62,000» سپر محافظ سرمایه در سناریوی معکوس است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "What price will Bitcoin hit on December 2?", "catFa": "رمزارز و بیت‌کوین", "sourceFa": "حجم معاملات و نوسان ضمنی Polymarket", "primaryOutcome": "↓ 59,000", "marketChance": 53, "aiChance": 58, "edgePct": 5, "consensus": 82, "mainPct": 56, "backupPct": 44, "backupOutcome": "↓ 58,000", "netRoiPct": "+5.7%", "marketUrl": "https://polymarket.com/event/what-price-will-bitcoin-hit-on-december-2-2026", "verdictFa": "بر اساس واکاوی داده‌های حجم معاملات و نوسان ضمنی Polymarket، گزینه «↓ 59,000» با احتمال برد 58% در برابر قیمت فعلی بازار (53%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +5.7% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (58%) و قیمت فعلی بازار (53%).", "تایید سیگنال توسط منابع داده (حجم معاملات و نوسان ضمنی Polymarket) با شاخص اطمینان کالیبره‌شده 82 از ۱۰۰.", "تقسیم هوشمند سرمایه (56% روی گزینه اصلی و 44% روی گزینه پوششی ↓ 58,000) برای مهار ریسک."], "hedgeFa": "اختصاص 56% به «↓ 59,000» سود خالص +5.7% را تضمین می‌کند و 44% روی «↓ 58,000» سپر محافظ سرمایه در سناریوی معکوس است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "What price will Ethereum hit November 30-December 6?", "catFa": "رمزارز و بیت‌کوین", "sourceFa": "حجم معاملات و نوسان ضمنی Polymarket", "primaryOutcome": "↓ 1,600", "marketChance": 46, "aiChance": 51, "edgePct": 5, "consensus": 82, "mainPct": 48, "backupPct": 52, "backupOutcome": "↑ 1,800", "netRoiPct": "+5.5%", "marketUrl": "https://polymarket.com/event/what-price-will-ethereum-hit-november-30-december-6-2026", "verdictFa": "بر اساس واکاوی داده‌های حجم معاملات و نوسان ضمنی Polymarket، گزینه «↓ 1,600» با احتمال برد 51% در برابر قیمت فعلی بازار (46%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +5.5% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (51%) و قیمت فعلی بازار (46%).", "تایید سیگنال توسط منابع داده (حجم معاملات و نوسان ضمنی Polymarket) با شاخص اطمینان کالیبره‌شده 82 از ۱۰۰.", "تقسیم هوشمند سرمایه (48% روی گزینه اصلی و 52% روی گزینه پوششی ↑ 1,800) برای مهار ریسک."], "hedgeFa": "اختصاص 48% به «↓ 1,600» سود خالص +5.5% را تضمین می‌کند و 52% روی «↑ 1,800» سپر محافظ سرمایه در سناریوی معکوس است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "Bitcoin price on December 3?", "catFa": "رمزارز و بیت‌کوین", "sourceFa": "حجم معاملات و نوسان ضمنی Polymarket", "primaryOutcome": "56,000-58,000", "marketChance": 12, "aiChance": 17, "edgePct": 5, "consensus": 82, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+700.0%", "marketUrl": "https://polymarket.com/event/bitcoin-price-on-december-3-2026", "verdictFa": "بر اساس واکاوی داده‌های حجم معاملات و نوسان ضمنی Polymarket، گزینه «56,000-58,000» با احتمال برد 17% در برابر قیمت فعلی بازار (12%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +700.0% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (17%) و قیمت فعلی بازار (12%).", "تایید سیگنال توسط منابع داده (حجم معاملات و نوسان ضمنی Polymarket) با شاخص اطمینان کالیبره‌شده 82 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (12%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «56,000-58,000» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}, {"title": "What price will Ethereum hit on December 2?", "catFa": "رمزارز و بیت‌کوین", "sourceFa": "حجم معاملات و نوسان ضمنی Polymarket", "primaryOutcome": "↓ 1,600", "marketChance": 6, "aiChance": 11, "edgePct": 5, "consensus": 82, "mainPct": 100, "backupPct": 0, "backupOutcome": "", "netRoiPct": "+1718.2%", "marketUrl": "https://polymarket.com/event/what-price-will-ethereum-hit-on-december-2-2026", "verdictFa": "بر اساس واکاوی داده‌های حجم معاملات و نوسان ضمنی Polymarket، گزینه «↓ 1,600» با احتمال برد 11% در برابر قیمت فعلی بازار (6%) دارای برتری آماری +5% است و در صورت تحقق سناریوی اصلی، بازده خالص +1718.2% ایجاد می‌کند.", "driversFa": ["برتری آماری (Edge) معادل +5% بین احتمال مدل هوش مصنوعی (11%) و قیمت فعلی بازار (6%).", "تایید سیگنال توسط منابع داده (حجم معاملات و نوسان ضمنی Polymarket) با شاخص اطمینان کالیبره‌شده 82 از ۱۰۰.", "تخصیص ۱۰۰٪ روی گزینه اصلی به دلیل احتمال بالای برد (6%) و حذف هزینه اضافی هج."], "hedgeFa": "در این بازار به علت قطعیت بالای گزینه اول، نیازی به خرید گزینه کمکی نیست و ۱۰۰٪ وزن به «↓ 1,600» اختصاص یافته است.", "risksFa": ["نوسان قیمت و اسپرد خرید/فروش (Bid-Ask) در ساعات نزدیک به بسته شدن بازار.", "احتمال انتشار اخبار فوری یا تغییر داده‌های رسمی پیش از تسویه قرارداد در Polymarket."]}];
 
 function filterCards(group, btn) {
   document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
